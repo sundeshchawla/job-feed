@@ -1,72 +1,71 @@
-# Job feed - 2026-11-28 04:46 UTC
+# Job feed - 2026-11-29 03:48 UTC
 
-Boards read: 142 of 339 - raw jobs 22517 - after title/location/date filters 1863 - kept 834
+Boards read: 142 of 339 - raw jobs 22589 - after title/location/date filters 1833 - kept 821
 
 | Country | Jobs |
 |---|---|
-| ae | 11 |
+| ae | 10 |
 | au | 19 |
 | ca | 136 |
-| ch | 20 |
-| ie | 91 |
-| in | 171 |
+| ch | 19 |
+| ie | 90 |
+| in | 170 |
 | lu | 3 |
-| nl | 13 |
+| nl | 12 |
 | sg | 39 |
-| uk | 117 |
-| us | 214 |
+| uk | 119 |
+| us | 204 |
 
 ## Boards with jobs kept
 
 - Google (google): 65 of 187
-- Amazon (amazon): 58 of 376
+- Amazon (amazon): 57 of 376
 - Citi (workday): 54 of 512
 - JPMorgan Chase (oracle): 40 of 300
 - Salesforce (workday): 38 of 459
 - Oracle (oracle): 31 of 300
-- Mastercard (workday): 28 of 368
+- Mastercard (workday): 27 of 367
 - Okta (greenhouse): 27 of 360
-- NVIDIA (workday): 25 of 551
+- NVIDIA (workday): 26 of 551
 - MongoDB (greenhouse): 24 of 424
 - Workday (workday): 24 of 234
-- Barclays (workday): 21 of 341
-- State Street (workday): 21 of 410
+- Elastic (greenhouse): 23 of 376
+- Barclays (workday): 21 of 342
 - Adobe (workday): 20 of 139
-- Elastic (greenhouse): 19 of 369
+- State Street (workday): 20 of 409
 - Atlassian (atlassian): 18 of 218
 - Xero (ashby): 18 of 117
 - Airwallex (ashby): 17 of 502
-- Cloudflare (greenhouse): 16 of 532
+- Cloudflare (greenhouse): 15 of 532
 - OpenAI (ashby): 15 of 876
-- Databricks (greenhouse): 14 of 889
-- Fidelity Technology Group (workday): 14 of 320
+- Fidelity Technology Group (workday): 14 of 319
 - Affirm (greenhouse): 12 of 218
-- Robinhood (greenhouse): 12 of 162
+- Databricks (greenhouse): 12 of 889
 - ServiceNow (smartrecruiters): 12 of 500
-- Brex (greenhouse): 11 of 266
-- Deutsche Bank (workday): 10 of 332
+- Deutsche Bank (workday): 10 of 331
+- Robinhood (greenhouse): 10 of 162
+- Brex (greenhouse): 9 of 266
 - Grab (smartrecruiters): 9 of 449
-- PayPal (workday): 9 of 264
+- PayPal (workday): 9 of 265
 - Anthropic (greenhouse): 8 of 634
-- Bybit (greenhouse): 8 of 165
+- Bybit (greenhouse): 7 of 165
 - Cohere (ashby): 7 of 121
 - Dropbox (greenhouse): 6 of 51
-- Pinterest (greenhouse): 6 of 165
 - Toast (greenhouse): 6 of 298
 - 1Password (ashby): 5 of 79
+- Pinterest (greenhouse): 5 of 164
 - Ramp (ashby): 5 of 183
-- Snowflake (ashby): 5 of 380
 - Arhs (smartrecruiters): 4 of 66
 - Binance (greenhouse): 4 of 223
 - Deliveroo (greenhouse): 4 of 197
 - Discord (greenhouse): 4 of 30
-- Flexport (greenhouse): 4 of 209
 - Rubrik (greenhouse): 4 of 231
-- Samsara (greenhouse): 4 of 294
-- Coinbase (greenhouse): 3 of 256
+- Samsara (greenhouse): 4 of 298
+- Snowflake (ashby): 4 of 380
+- Coinbase (greenhouse): 3 of 257
 - Ebury (greenhouse): 3 of 171
+- Flexport (greenhouse): 3 of 207
 - Plaid (ashby): 3 of 144
-- Snyk (ashby): 3 of 35
 - Spotify (lever): 3 of 98
 - Thought Machine (ashby): 3 of 35
 - Wealthsimple (ashby): 3 of 36
@@ -74,7 +73,6 @@ Boards read: 142 of 339 - raw jobs 22517 - after title/location/date filters 186
 - Buildkite (greenhouse): 2 of 12
 - Faire (greenhouse): 2 of 71
 - Figma (greenhouse): 2 of 140
-- Flow Traders (greenhouse): 2 of 45
 - GoCardless (greenhouse): 2 of 23
 - Instacart (greenhouse): 2 of 97
 - Intercom (greenhouse): 2 of 135
@@ -82,14 +80,14 @@ Boards read: 142 of 339 - raw jobs 22517 - after title/location/date filters 186
 - Meesho (lever): 2 of 63
 - OKX (greenhouse): 2 of 386
 - Paddle (ashby): 2 of 13
+- Snyk (ashby): 2 of 35
 - Stripe (greenhouse): 2 of 771
-- Wayve (ashby): 2 of 151
-- Adyen (greenhouse): 1 of 233
 - Afterpay (greenhouse): 1 of 183
 - Airtasker (ashby): 1 of 5
 - Asana (greenhouse): 1 of 107
 - Catawiki (greenhouse): 1 of 30
 - Float (ashby): 1 of 19
+- Flow Traders (greenhouse): 1 of 45
 - Freshworks (smartrecruiters): 1 of 120
 - Gusto (greenhouse): 1 of 85
 - Lendable (ashby): 1 of 60
@@ -101,6 +99,7 @@ Boards read: 142 of 339 - raw jobs 22517 - after title/location/date filters 186
 - Thunes (greenhouse): 1 of 36
 - Tide (greenhouse): 1 of 94
 - Twilio (greenhouse): 1 of 114
+- Wayve (ashby): 1 of 151
 - Workhuman (ashby): 1 of 12
 - Zeta (lever): 1 of 38
 

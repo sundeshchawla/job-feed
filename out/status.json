@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-28T04:46:15.623381+00:00",
- "seconds": 123,
- "rawJobs": 22517,
- "candidates": 1863,
- "kept": 834,
+ "generatedAt": "2026-11-29T03:48:19.138919+00:00",
+ "seconds": 110,
+ "rawJobs": 22589,
+ "candidates": 1833,
+ "kept": 821,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -44,7 +44,7 @@
     }
    ],
    "ok": true,
-   "total": 515,
+   "total": 582,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -114,7 +114,7 @@
    ],
    "ok": true,
    "total": 233,
-   "inTarget": 1,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "adyen",
@@ -248,7 +248,7 @@
    ],
    "ok": true,
    "total": 376,
-   "inTarget": 58,
+   "inTarget": 57,
    "error": "",
    "used": {
     "type": "amazon"
@@ -462,7 +462,7 @@
     }
    ],
    "ok": true,
-   "total": 341,
+   "total": 342,
    "inTarget": 21,
    "error": "",
    "used": {
@@ -609,7 +609,7 @@
    ],
    "ok": true,
    "total": 266,
-   "inTarget": 11,
+   "inTarget": 9,
    "error": "",
    "used": {
     "slug": "brex",
@@ -672,7 +672,7 @@
    ],
    "ok": true,
    "total": 165,
-   "inTarget": 8,
+   "inTarget": 7,
    "error": "",
    "used": {
     "slug": "bybit",
@@ -910,7 +910,7 @@
    ],
    "ok": true,
    "total": 532,
-   "inTarget": 16,
+   "inTarget": 15,
    "error": "",
    "used": {
     "slug": "cloudflare",
@@ -963,7 +963,7 @@
     }
    ],
    "ok": true,
-   "total": 256,
+   "total": 257,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -1083,7 +1083,7 @@
    ],
    "ok": true,
    "total": 889,
-   "inTarget": 14,
+   "inTarget": 12,
    "error": "",
    "used": {
     "slug": "databricks",
@@ -1203,7 +1203,7 @@
     }
    ],
    "ok": true,
-   "total": 332,
+   "total": 331,
    "inTarget": 10,
    "error": "",
    "used": {
@@ -1340,8 +1340,8 @@
     }
    ],
    "ok": true,
-   "total": 369,
-   "inTarget": 19,
+   "total": 376,
+   "inTarget": 23,
    "error": "",
    "used": {
     "slug": "elastic",
@@ -1495,7 +1495,7 @@
     }
    ],
    "ok": true,
-   "total": 320,
+   "total": 319,
    "inTarget": 14,
    "error": "",
    "used": {
@@ -1533,8 +1533,8 @@
     }
    ],
    "ok": true,
-   "total": 209,
-   "inTarget": 4,
+   "total": 207,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "flexport",
@@ -1597,7 +1597,7 @@
    ],
    "ok": true,
    "total": 45,
-   "inTarget": 2,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "flowtraders",
@@ -2329,8 +2329,8 @@
     }
    ],
    "ok": true,
-   "total": 368,
-   "inTarget": 28,
+   "total": 367,
+   "inTarget": 27,
    "error": "",
    "used": {
     "type": "workday",
@@ -2468,7 +2468,7 @@
     }
    ],
    "ok": true,
-   "total": 56,
+   "total": 55,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2628,7 +2628,7 @@
    ],
    "ok": true,
    "total": 551,
-   "inTarget": 25,
+   "inTarget": 26,
    "error": "",
    "used": {
     "type": "workday",
@@ -2853,7 +2853,7 @@
     }
    ],
    "ok": true,
-   "total": 264,
+   "total": 265,
    "inTarget": 9,
    "error": "",
    "used": {
@@ -2909,8 +2909,8 @@
     }
    ],
    "ok": true,
-   "total": 165,
-   "inTarget": 6,
+   "total": 164,
+   "inTarget": 5,
    "error": "",
    "used": {
     "slug": "pinterest",
@@ -3153,7 +3153,7 @@
    ],
    "ok": true,
    "total": 162,
-   "inTarget": 12,
+   "inTarget": 10,
    "error": "",
    "used": {
     "slug": "robinhood",
@@ -3248,7 +3248,7 @@
     }
    ],
    "ok": true,
-   "total": 294,
+   "total": 298,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -3438,7 +3438,7 @@
    ],
    "ok": true,
    "total": 380,
-   "inTarget": 5,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "snowflake",
@@ -3456,7 +3456,7 @@
    ],
    "ok": true,
    "total": 35,
-   "inTarget": 3,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "snyk",
@@ -3558,8 +3558,8 @@
     }
    ],
    "ok": true,
-   "total": 410,
-   "inTarget": 21,
+   "total": 409,
+   "inTarget": 20,
    "error": "",
    "used": {
     "type": "workday",
@@ -3605,7 +3605,7 @@
     }
    ],
    "ok": true,
-   "total": 152,
+   "total": 151,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4113,7 +4113,7 @@
    ],
    "ok": true,
    "total": 151,
-   "inTarget": 2,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "wayve",

@@ -1,111 +1,102 @@
-# Job feed - 2026-12-01 11:55 UTC
+# Job feed - 2026-12-02 18:17 UTC
 
-Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 1804 - kept 806
+Boards read: 127 of 339 - raw jobs 17982 - after title/location/date filters 1077 - kept 554
 
 | Country | Jobs |
 |---|---|
-| ae | 11 |
-| au | 18 |
-| ca | 138 |
-| ch | 19 |
-| ie | 93 |
-| in | 165 |
+| ae | 10 |
+| au | 16 |
+| ca | 110 |
+| ch | 15 |
+| ie | 56 |
+| in | 89 |
 | lu | 4 |
-| nl | 11 |
-| sg | 41 |
-| uk | 108 |
-| us | 198 |
+| nl | 6 |
+| sg | 33 |
+| uk | 75 |
+| us | 140 |
 
 ## Boards with jobs kept
 
-- Google (google): 67 of 186
-- Amazon (amazon): 56 of 378
-- Citi (workday): 55 of 515
-- JPMorgan Chase (oracle): 42 of 300
-- Salesforce (workday): 38 of 461
+- Google (google): 66 of 188
+- Amazon (amazon): 54 of 375
+- JPMorgan Chase (oracle): 43 of 300
 - Oracle (oracle): 31 of 300
-- NVIDIA (workday): 25 of 549
-- MongoDB (greenhouse): 24 of 420
-- Okta (greenhouse): 24 of 359
-- Workday (workday): 24 of 232
-- Elastic (greenhouse): 23 of 366
-- Barclays (workday): 22 of 341
-- Adobe (workday): 20 of 136
-- Mastercard (workday): 20 of 318
-- Atlassian (atlassian): 18 of 225
-- Airwallex (ashby): 17 of 511
-- State Street (workday): 16 of 392
-- Xero (ashby): 16 of 112
-- Cloudflare (greenhouse): 15 of 538
-- Fidelity Technology Group (workday): 15 of 309
-- OpenAI (ashby): 15 of 862
-- ServiceNow (smartrecruiters): 13 of 500
-- Affirm (greenhouse): 12 of 214
-- Databricks (greenhouse): 12 of 881
-- Deutsche Bank (workday): 10 of 331
-- PayPal (workday): 10 of 267
-- Brex (greenhouse): 9 of 271
-- Grab (smartrecruiters): 9 of 440
+- MongoDB (greenhouse): 24 of 426
+- Okta (greenhouse): 24 of 368
+- Elastic (greenhouse): 23 of 373
+- Atlassian (atlassian): 20 of 222
+- Airwallex (ashby): 17 of 513
+- Xero (ashby): 16 of 105
+- Cloudflare (greenhouse): 15 of 549
+- OpenAI (ashby): 15 of 866
+- ServiceNow (smartrecruiters): 15 of 500
+- Affirm (greenhouse): 12 of 216
+- Brex (greenhouse): 9 of 279
+- Databricks (greenhouse): 9 of 881
+- Grab (smartrecruiters): 9 of 434
 - Robinhood (greenhouse): 9 of 179
-- Bybit (greenhouse): 8 of 164
-- Dropbox (greenhouse): 8 of 55
-- Anthropic (greenhouse): 7 of 630
-- Cohere (ashby): 7 of 118
-- Toast (greenhouse): 7 of 286
+- Bybit (greenhouse): 8 of 159
+- Dropbox (greenhouse): 8 of 59
+- Anthropic (greenhouse): 7 of 635
+- Cohere (ashby): 7 of 117
+- Toast (greenhouse): 7 of 281
 - Arhs (smartrecruiters): 5 of 70
-- Binance (greenhouse): 5 of 231
-- Pinterest (greenhouse): 5 of 158
+- Binance (greenhouse): 5 of 230
+- Faire (greenhouse): 5 of 72
+- Pinterest (greenhouse): 5 of 152
 - Ramp (ashby): 5 of 181
-- 1Password (ashby): 4 of 83
-- Discord (greenhouse): 4 of 29
-- Faire (greenhouse): 4 of 73
-- Rubrik (greenhouse): 4 of 234
-- Deliveroo (greenhouse): 3 of 199
-- Ebury (greenhouse): 3 of 172
-- Samsara (greenhouse): 3 of 307
-- Snowflake (ashby): 3 of 379
-- Spotify (lever): 3 of 103
-- Wealthsimple (ashby): 3 of 35
-- Benevity (ashby): 2 of 22
-- Buildkite (greenhouse): 2 of 10
-- Coinbase (greenhouse): 2 of 252
-- Figma (greenhouse): 2 of 138
-- GoCardless (greenhouse): 2 of 21
-- Instacart (greenhouse): 2 of 94
-- Intercom (greenhouse): 2 of 132
-- Lyft (greenhouse): 2 of 149
-- OKX (greenhouse): 2 of 390
-- Paddle (ashby): 2 of 13
-- Plaid (ashby): 2 of 143
-- Snyk (ashby): 2 of 35
-- Squarespace (greenhouse): 2 of 21
-- Stripe (greenhouse): 2 of 765
+- 1Password (ashby): 4 of 80
+- Benevity (ashby): 4 of 24
+- Discord (greenhouse): 4 of 30
+- Rubrik (greenhouse): 4 of 228
+- Spotify (lever): 4 of 103
+- Deliveroo (greenhouse): 3 of 202
+- Lyft (greenhouse): 3 of 148
+- Samsara (greenhouse): 3 of 293
+- Snowflake (ashby): 3 of 386
+- Wealthsimple (ashby): 3 of 32
+- Buildkite (greenhouse): 2 of 11
+- Coinbase (greenhouse): 2 of 259
+- Ebury (greenhouse): 2 of 174
+- Figma (greenhouse): 2 of 136
+- GoCardless (greenhouse): 2 of 22
+- Instacart (greenhouse): 2 of 92
+- Intercom (greenhouse): 2 of 129
+- OKX (greenhouse): 2 of 391
+- Paddle (ashby): 2 of 12
+- Plaid (ashby): 2 of 142
+- Snyk (ashby): 2 of 31
+- Squarespace (greenhouse): 2 of 19
+- Stripe (greenhouse): 2 of 763
 - Airtasker (ashby): 1 of 5
-- Asana (greenhouse): 1 of 104
-- Catawiki (greenhouse): 1 of 30
-- Flexport (greenhouse): 1 of 209
+- Asana (greenhouse): 1 of 103
+- Catawiki (greenhouse): 1 of 29
+- Flexport (greenhouse): 1 of 216
 - Float (ashby): 1 of 18
-- Freshworks (smartrecruiters): 1 of 118
-- Gusto (greenhouse): 1 of 84
+- Freshworks (smartrecruiters): 1 of 113
+- Gusto (greenhouse): 1 of 80
+- IMC (greenhouse): 1 of 146
 - Lendable (ashby): 1 of 60
-- Meesho (lever): 1 of 65
-- Mollie (ashby): 1 of 46
-- Nexthink (smartrecruiters): 1 of 59
-- Outreach (lever): 1 of 14
-- Reddit (greenhouse): 1 of 150
+- Meesho (lever): 1 of 64
+- Mollie (ashby): 1 of 49
+- Nexthink (smartrecruiters): 1 of 56
+- Outreach (lever): 1 of 12
+- Reddit (greenhouse): 1 of 148
 - Thought Machine (ashby): 1 of 36
 - Thunes (greenhouse): 1 of 36
-- Tide (greenhouse): 1 of 98
-- Twilio (greenhouse): 1 of 113
-- Wayve (ashby): 1 of 152
+- Tide (greenhouse): 1 of 101
 - Workhuman (ashby): 1 of 13
+- Xendit (greenhouse): 1 of 15
 - Zeta (lever): 1 of 37
 
 ## Not reachable
 
 - ABN AMRO: no public board found
+- Accenture: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Ada: no public board found
 - ADCB: no public board found
+- Adobe: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Advance.ai: no public board found
 - Ahrefs: no public board found
 - AlphaGrep: no public board found
@@ -122,6 +113,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Avaloq: no public board found
 - Backbase: no public board found
 - Banque de Luxembourg: no public board found
+- Barclays: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Bayut: no public board found
 - Beekeeper: no public board found
 - BGL BNP Paribas: no public board found
@@ -140,6 +132,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Checkout.com: no public board found
 - CIBC: no public board found
 - Cisco: no public board found
+- Citi: workday: HTTPError: HTTP Error 429: Too Many Requests
 - ClearScore: no public board found
 - Clearstream: no public board found
 - Clio: no public board found
@@ -155,6 +148,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Deloitte: no public board found
 - Deloitte Consulting: no public board found
 - Deriv: no public board found
+- Deutsche Bank: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Deutsche Borse: no public board found
 - Digitec Galaxus: no public board found
 - Docusign: no public board found
@@ -175,8 +169,10 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - FAB: no public board found
 - Fenergo: no public board found
 - Fidelity: no public board found
+- Fidelity Technology Group: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Flipkart: no public board found
 - Framer: no public board found
+- Funding Societies: workable: HTTPError: HTTP Error 429: Too Many Requests
 - G42: no public board found
 - Glean: no public board found
 - Gojek: no public board found
@@ -209,6 +205,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Mambu: no public board found
 - Mantel: no public board found
 - Mashreq: no public board found
+- Mastercard: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Messagebird: no public board found
 - Meta: no public board found
 - Microsoft: no public board found
@@ -217,12 +214,14 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Netflix: no public board found
 - Noon: no public board found
 - Nutanix: no public board found
+- NVIDIA: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Ocado: no public board found
 - OCBC: no public board found
 - Octopus Energy: no public board found
 - Ohpen: no public board found
 - On: no public board found
 - Optiver: no public board found
+- PayPal: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Personio: no public board found
 - PhonePe: no public board found
 - Picnic: no public board found
@@ -244,6 +243,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Rippling: no public board found
 - Rokt: no public board found
 - SafetyCulture: no public board found
+- Salesforce: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Sarwa: no public board found
 - Scotiabank: no public board found
 - Sea: no public board found
@@ -260,6 +260,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Spuerkeess: no public board found
 - Starling: no public board found
 - StashAway: no public board found
+- State Street: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Susquehanna: no public board found
 - Swiss Life: no public board found
 - Swiss Re: no public board found
@@ -282,6 +283,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Tyro: no public board found
 - Uber: no public board found
 - UBS: no public board found
+- Udemy: greenhouse: HTTPError: HTTP Error 404: Not Found
 - Unity: no public board found
 - UOB: no public board found
 - Veeam: no public board found
@@ -292,6 +294,7 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Wipro: no public board found
 - Wise: no public board found
 - WiseTech: no public board found
+- Workday: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Yokoy: no public board found
 - Zalando: no public board found
 - Zendesk: no public board found
@@ -299,4 +302,5 @@ Boards read: 142 of 339 - raw jobs 22483 - after title/location/date filters 180
 - Zillow: no public board found
 - Zip: no public board found
 - Zomato: no public board found
+- Zopa: lever: TimeoutError: The read operation timed out
 - Zurcher Kantonalbank: no public board found

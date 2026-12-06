@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-05T04:28:24.130767+00:00",
- "seconds": 27,
- "rawJobs": 17547,
- "candidates": 1036,
- "kept": 524,
+ "generatedAt": "2026-12-06T04:01:25.020660+00:00",
+ "seconds": 47,
+ "rawJobs": 18000,
+ "candidates": 1111,
+ "kept": 553,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -200,8 +200,8 @@
     }
    ],
    "ok": true,
-   "total": 517,
-   "inTarget": 17,
+   "total": 519,
+   "inTarget": 16,
    "error": "",
    "used": {
     "slug": "airwallex",
@@ -235,8 +235,8 @@
     }
    ],
    "ok": true,
-   "total": 378,
-   "inTarget": 57,
+   "total": 377,
+   "inTarget": 56,
    "error": "",
    "used": {
     "type": "amazon"
@@ -590,7 +590,7 @@
     }
    ],
    "ok": true,
-   "total": 262,
+   "total": 260,
    "inTarget": 9,
    "error": "",
    "used": {
@@ -886,7 +886,7 @@
    ],
    "ok": true,
    "total": 539,
-   "inTarget": 15,
+   "inTarget": 14,
    "error": "",
    "used": {
     "slug": "cloudflare",
@@ -1058,8 +1058,8 @@
     }
    ],
    "ok": true,
-   "total": 847,
-   "inTarget": 4,
+   "total": 846,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "databricks",
@@ -1310,8 +1310,8 @@
     }
    ],
    "ok": true,
-   "total": 364,
-   "inTarget": 23,
+   "total": 366,
+   "inTarget": 22,
    "error": "",
    "used": {
     "slug": "elastic",
@@ -1720,7 +1720,7 @@
     }
    ],
    "ok": true,
-   "total": 431,
+   "total": 430,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -1983,7 +1983,7 @@
     }
    ],
    "ok": true,
-   "total": 127,
+   "total": 130,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2138,7 +2138,7 @@
     }
    ],
    "ok": true,
-   "total": 7,
+   "total": 6,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2408,7 +2408,7 @@
     }
    ],
    "ok": true,
-   "total": 433,
+   "total": 432,
    "inTarget": 25,
    "error": "",
    "used": {
@@ -2489,7 +2489,7 @@
     }
    ],
    "ok": true,
-   "total": 56,
+   "total": 55,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -2653,8 +2653,8 @@
     }
    ],
    "ok": true,
-   "total": 360,
-   "inTarget": 29,
+   "total": 359,
+   "inTarget": 28,
    "error": "",
    "used": {
     "slug": "okta",
@@ -2855,8 +2855,8 @@
     }
    ],
    "ok": true,
-   "total": 144,
-   "inTarget": 5,
+   "total": 145,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "pinterest",
@@ -3098,7 +3098,7 @@
     }
    ],
    "ok": true,
-   "total": 182,
+   "total": 179,
    "inTarget": 7,
    "error": "",
    "used": {
@@ -3173,10 +3173,16 @@
      "site": "External_Career_Site"
     }
    ],
-   "ok": false,
-   "total": 0,
-   "inTarget": 0,
-   "error": "workday: HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "total": 462,
+   "inTarget": 37,
+   "error": "",
+   "used": {
+    "type": "workday",
+    "tenant": "salesforce",
+    "wd": "wd12",
+    "site": "External_Career_Site"
+   }
   },
   "Samsara": {
    "company": "Samsara",
@@ -3188,7 +3194,7 @@
     }
    ],
    "ok": true,
-   "total": 298,
+   "total": 291,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3539,7 +3545,7 @@
     }
    ],
    "ok": true,
-   "total": 142,
+   "total": 141,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3814,7 +3820,7 @@
     }
    ],
    "ok": true,
-   "total": 293,
+   "total": 294,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -3873,7 +3879,7 @@
     }
    ],
    "ok": true,
-   "total": 102,
+   "total": 103,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4166,7 +4172,7 @@
     }
    ],
    "ok": true,
-   "total": 18,
+   "total": 19,
    "inTarget": 1,
    "error": "",
    "used": {

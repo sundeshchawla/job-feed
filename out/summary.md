@@ -1,66 +1,67 @@
-# Job feed - 2026-12-05 04:28 UTC
+# Job feed - 2026-12-06 04:01 UTC
 
-Boards read: 129 of 339 - raw jobs 17547 - after title/location/date filters 1036 - kept 524
+Boards read: 130 of 339 - raw jobs 18000 - after title/location/date filters 1111 - kept 553
 
 | Country | Jobs |
 |---|---|
-| ae | 9 |
-| au | 13 |
+| ae | 10 |
+| au | 14 |
 | ca | 109 |
-| ch | 15 |
-| ie | 59 |
-| in | 75 |
+| ch | 16 |
+| ie | 63 |
+| in | 87 |
 | lu | 4 |
 | nl | 6 |
 | sg | 35 |
-| uk | 70 |
-| us | 129 |
+| uk | 69 |
+| us | 140 |
 
 ## Boards with jobs kept
 
 - Google (google): 64 of 188
-- Amazon (amazon): 57 of 378
+- Amazon (amazon): 56 of 377
 - JPMorgan Chase (oracle): 41 of 300
-- Okta (greenhouse): 29 of 360
+- Salesforce (workday): 37 of 462
+- Okta (greenhouse): 28 of 359
 - Oracle (oracle): 28 of 300
-- MongoDB (greenhouse): 25 of 433
-- Elastic (greenhouse): 23 of 364
-- Airwallex (ashby): 17 of 517
+- MongoDB (greenhouse): 25 of 432
+- Elastic (greenhouse): 22 of 366
+- Airwallex (ashby): 16 of 519
 - Atlassian (atlassian): 15 of 209
-- Cloudflare (greenhouse): 15 of 539
 - Xero (ashby): 15 of 106
+- Cloudflare (greenhouse): 14 of 539
 - OpenAI (ashby): 13 of 884
 - Affirm (greenhouse): 12 of 226
-- Brex (greenhouse): 9 of 262
+- Brex (greenhouse): 9 of 260
 - Bybit (greenhouse): 8 of 158
 - Dropbox (greenhouse): 8 of 78
-- Grab (smartrecruiters): 8 of 431
-- Toast (greenhouse): 8 of 293
+- Grab (smartrecruiters): 8 of 430
+- Toast (greenhouse): 8 of 294
 - Binance (greenhouse): 7 of 222
-- Robinhood (greenhouse): 7 of 182
+- Robinhood (greenhouse): 7 of 179
 - Benevity (ashby): 6 of 24
 - Anthropic (greenhouse): 5 of 667
 - Arhs (smartrecruiters): 5 of 71
 - Faire (greenhouse): 5 of 73
-- Pinterest (greenhouse): 5 of 144
 - Ramp (ashby): 5 of 185
 - 1Password (ashby): 4 of 72
-- Databricks (greenhouse): 4 of 847
 - Discord (greenhouse): 4 of 32
 - Instacart (greenhouse): 4 of 104
+- Pinterest (greenhouse): 4 of 145
 - Rubrik (greenhouse): 4 of 230
 - Snowflake (ashby): 4 of 398
 - Spotify (lever): 4 of 110
 - Datadog (greenhouse): 3 of 392
 - Deliveroo (greenhouse): 3 of 192
 - Plaid (ashby): 3 of 140
-- Samsara (greenhouse): 3 of 298
+- Samsara (greenhouse): 3 of 291
 - Wealthsimple (ashby): 3 of 31
 - Buildkite (greenhouse): 2 of 16
 - Cohere (ashby): 2 of 113
+- Databricks (greenhouse): 2 of 846
 - Figma (greenhouse): 2 of 132
 - GoCardless (greenhouse): 2 of 21
-- Intercom (greenhouse): 2 of 127
+- Intercom (greenhouse): 2 of 130
 - Lyft (greenhouse): 2 of 147
 - OKX (greenhouse): 2 of 402
 - Paddle (ashby): 2 of 15
@@ -77,7 +78,7 @@ Boards read: 129 of 339 - raw jobs 17547 - after title/location/date filters 103
 - IMC (greenhouse): 1 of 142
 - Lendable (ashby): 1 of 55
 - Mollie (ashby): 1 of 44
-- Nexthink (smartrecruiters): 1 of 56
+- Nexthink (smartrecruiters): 1 of 55
 - Outreach (lever): 1 of 18
 - Reddit (greenhouse): 1 of 171
 - Smartsheet (greenhouse): 1 of 85
@@ -85,7 +86,7 @@ Boards read: 129 of 339 - raw jobs 17547 - after title/location/date filters 103
 - Thought Machine (ashby): 1 of 36
 - Thunes (greenhouse): 1 of 39
 - Workhuman (ashby): 1 of 11
-- Xendit (greenhouse): 1 of 18
+- Xendit (greenhouse): 1 of 19
 - Zeta (lever): 1 of 37
 
 ## Not reachable
@@ -240,7 +241,6 @@ Boards read: 129 of 339 - raw jobs 17547 - after title/location/date filters 103
 - Rippling: no public board found
 - Rokt: no public board found
 - SafetyCulture: no public board found
-- Salesforce: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Sarwa: no public board found
 - Scotiabank: no public board found
 - Sea: no public board found

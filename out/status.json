@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-06T04:01:25.020660+00:00",
- "seconds": 47,
- "rawJobs": 18000,
- "candidates": 1111,
- "kept": 553,
+ "generatedAt": "2026-12-07T04:19:43.066454+00:00",
+ "seconds": 40,
+ "rawJobs": 17998,
+ "candidates": 1100,
+ "kept": 540,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -16,7 +16,7 @@
    ],
    "ok": true,
    "total": 72,
-   "inTarget": 4,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "1password",
@@ -200,7 +200,7 @@
     }
    ],
    "ok": true,
-   "total": 519,
+   "total": 520,
    "inTarget": 16,
    "error": "",
    "used": {
@@ -235,7 +235,7 @@
     }
    ],
    "ok": true,
-   "total": 377,
+   "total": 379,
    "inTarget": 56,
    "error": "",
    "used": {
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 667,
+   "total": 666,
    "inTarget": 5,
    "error": "",
    "used": {
@@ -386,7 +386,7 @@
     }
    ],
    "ok": true,
-   "total": 209,
+   "total": 208,
    "inTarget": 15,
    "error": "",
    "used": {
@@ -698,7 +698,7 @@
     }
    ],
    "ok": true,
-   "total": 35,
+   "total": 36,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -886,7 +886,7 @@
    ],
    "ok": true,
    "total": 539,
-   "inTarget": 14,
+   "inTarget": 11,
    "error": "",
    "used": {
     "slug": "cloudflare",
@@ -912,7 +912,7 @@
     }
    ],
    "ok": true,
-   "total": 113,
+   "total": 112,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1076,7 +1076,7 @@
     }
    ],
    "ok": true,
-   "total": 392,
+   "total": 391,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -1720,7 +1720,7 @@
     }
    ],
    "ok": true,
-   "total": 430,
+   "total": 426,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -2021,7 +2021,7 @@
    ],
    "ok": true,
    "total": 300,
-   "inTarget": 41,
+   "inTarget": 40,
    "error": "",
    "used": {
     "type": "oracle",
@@ -2156,7 +2156,7 @@
     }
    ],
    "ok": true,
-   "total": 55,
+   "total": 54,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -2354,7 +2354,7 @@
     }
    ],
    "ok": true,
-   "total": 13,
+   "total": 12,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2409,7 +2409,7 @@
    ],
    "ok": true,
    "total": 432,
-   "inTarget": 25,
+   "inTarget": 24,
    "error": "",
    "used": {
     "slug": "mongodb",
@@ -2489,7 +2489,7 @@
     }
    ],
    "ok": true,
-   "total": 55,
+   "total": 54,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -2698,8 +2698,8 @@
     }
    ],
    "ok": true,
-   "total": 884,
-   "inTarget": 13,
+   "total": 883,
+   "inTarget": 10,
    "error": "",
    "used": {
     "slug": "openai",
@@ -3099,7 +3099,7 @@
    ],
    "ok": true,
    "total": 179,
-   "inTarget": 7,
+   "inTarget": 6,
    "error": "",
    "used": {
     "slug": "robinhood",
@@ -3145,7 +3145,7 @@
     }
    ],
    "ok": true,
-   "total": 230,
+   "total": 231,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -3174,7 +3174,7 @@
     }
    ],
    "ok": true,
-   "total": 462,
+   "total": 463,
    "inTarget": 37,
    "error": "",
    "used": {
@@ -3194,7 +3194,7 @@
     }
    ],
    "ok": true,
-   "total": 291,
+   "total": 299,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3383,7 +3383,7 @@
     }
    ],
    "ok": true,
-   "total": 398,
+   "total": 401,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -3430,7 +3430,7 @@
    ],
    "ok": true,
    "total": 110,
-   "inTarget": 4,
+   "inTarget": 2,
    "error": "",
    "used": {
     "eu": false,
@@ -3545,7 +3545,7 @@
     }
    ],
    "ok": true,
-   "total": 141,
+   "total": 140,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3820,8 +3820,8 @@
     }
    ],
    "ok": true,
-   "total": 294,
-   "inTarget": 8,
+   "total": 292,
+   "inTarget": 7,
    "error": "",
    "used": {
     "slug": "toast",
@@ -4172,7 +4172,7 @@
     }
    ],
    "ok": true,
-   "total": 19,
+   "total": 18,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -4190,7 +4190,7 @@
     }
    ],
    "ok": true,
-   "total": 106,
+   "total": 103,
    "inTarget": 15,
    "error": "",
    "used": {

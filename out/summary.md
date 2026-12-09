@@ -1,88 +1,87 @@
-# Job feed - 2026-12-08 08:18 UTC
+# Job feed - 2026-12-09 07:43 UTC
 
-Boards read: 130 of 339 - raw jobs 17953 - after title/location/date filters 1097 - kept 533
+Boards read: 130 of 339 - raw jobs 17840 - after title/location/date filters 1119 - kept 545
 
 | Country | Jobs |
 |---|---|
-| ae | 10 |
+| ae | 11 |
 | au | 17 |
-| ca | 102 |
+| ca | 104 |
 | ch | 16 |
 | ie | 58 |
-| in | 86 |
+| in | 87 |
 | lu | 4 |
 | nl | 6 |
-| sg | 38 |
-| uk | 67 |
-| us | 129 |
+| sg | 36 |
+| uk | 70 |
+| us | 136 |
 
 ## Boards with jobs kept
 
-- Amazon (amazon): 60 of 379
-- Google (google): 60 of 184
-- JPMorgan Chase (oracle): 37 of 300
-- Salesforce (workday): 35 of 466
-- Okta (greenhouse): 28 of 348
-- Oracle (oracle): 27 of 300
-- Elastic (greenhouse): 25 of 367
-- MongoDB (greenhouse): 20 of 434
-- Airwallex (ashby): 16 of 513
-- Xero (ashby): 16 of 102
-- Atlassian (atlassian): 15 of 210
+- Google (google): 62 of 186
+- Amazon (amazon): 61 of 380
+- JPMorgan Chase (oracle): 39 of 300
+- Salesforce (workday): 34 of 468
+- Okta (greenhouse): 27 of 341
+- Oracle (oracle): 26 of 300
+- Elastic (greenhouse): 25 of 364
+- MongoDB (greenhouse): 21 of 432
+- Airwallex (ashby): 17 of 519
+- Atlassian (atlassian): 15 of 204
+- Xero (ashby): 15 of 105
 - Cloudflare (greenhouse): 13 of 540
-- Affirm (greenhouse): 12 of 228
-- Binance (greenhouse): 11 of 227
-- OpenAI (ashby): 10 of 885
-- Brex (greenhouse): 9 of 263
-- Bybit (greenhouse): 8 of 154
+- Affirm (greenhouse): 12 of 225
+- Binance (greenhouse): 11 of 223
+- OpenAI (ashby): 10 of 881
+- Brex (greenhouse): 9 of 264
+- Bybit (greenhouse): 9 of 155
 - Dropbox (greenhouse): 8 of 83
-- Grab (smartrecruiters): 8 of 428
-- Toast (greenhouse): 7 of 275
-- Snowflake (ashby): 6 of 399
-- Arhs (smartrecruiters): 5 of 73
-- Benevity (ashby): 5 of 24
-- Faire (greenhouse): 5 of 77
-- Ramp (ashby): 5 of 185
-- Robinhood (greenhouse): 5 of 178
-- Deliveroo (greenhouse): 4 of 191
-- Discord (greenhouse): 4 of 31
-- Instacart (greenhouse): 4 of 104
-- Pinterest (greenhouse): 4 of 141
-- Rubrik (greenhouse): 4 of 229
+- Grab (smartrecruiters): 8 of 422
+- Snowflake (ashby): 8 of 419
+- Toast (greenhouse): 7 of 273
+- Faire (greenhouse): 6 of 80
+- Robinhood (greenhouse): 6 of 180
+- Arhs (smartrecruiters): 5 of 72
+- Benevity (ashby): 5 of 26
+- Pinterest (greenhouse): 5 of 137
+- Ramp (ashby): 5 of 187
+- Anthropic (greenhouse): 4 of 681
+- Deliveroo (greenhouse): 4 of 192
+- Discord (greenhouse): 4 of 29
+- Instacart (greenhouse): 4 of 107
+- Rubrik (greenhouse): 4 of 232
 - 1Password (ashby): 3 of 71
-- Anthropic (greenhouse): 3 of 681
-- Datadog (greenhouse): 3 of 388
-- Plaid (ashby): 3 of 142
-- Wealthsimple (ashby): 3 of 30
+- Datadog (greenhouse): 3 of 395
+- OKX (greenhouse): 3 of 403
+- Plaid (ashby): 3 of 139
+- Stripe (greenhouse): 3 of 738
+- Wealthsimple (ashby): 3 of 31
 - Buildkite (greenhouse): 2 of 16
-- Databricks (greenhouse): 2 of 837
 - GoCardless (greenhouse): 2 of 23
-- Intercom (greenhouse): 2 of 130
-- Lyft (greenhouse): 2 of 145
-- OKX (greenhouse): 2 of 408
-- Paddle (ashby): 2 of 14
-- Samsara (greenhouse): 2 of 310
+- Intercom (greenhouse): 2 of 134
+- Lyft (greenhouse): 2 of 140
+- Nexthink (smartrecruiters): 2 of 55
+- Paddle (ashby): 2 of 12
+- Samsara (greenhouse): 2 of 309
+- Smartsheet (greenhouse): 2 of 82
 - Snyk (ashby): 2 of 34
-- Spotify (lever): 2 of 107
-- Squarespace (greenhouse): 2 of 21
-- Airbnb (greenhouse): 1 of 192
-- Asana (greenhouse): 1 of 111
+- Squarespace (greenhouse): 2 of 22
+- Airbnb (greenhouse): 1 of 186
+- Asana (greenhouse): 1 of 105
 - Catawiki (greenhouse): 1 of 28
-- Flexport (greenhouse): 1 of 215
-- Freshworks (smartrecruiters): 1 of 111
-- Gusto (greenhouse): 1 of 83
-- IMC (greenhouse): 1 of 139
-- Lendable (ashby): 1 of 57
-- Mollie (ashby): 1 of 43
-- Nexthink (smartrecruiters): 1 of 54
-- Outreach (lever): 1 of 15
+- Databricks (greenhouse): 1 of 820
+- Flexport (greenhouse): 1 of 220
+- Freshworks (smartrecruiters): 1 of 110
+- Gusto (greenhouse): 1 of 81
+- IMC (greenhouse): 1 of 141
+- Lendable (ashby): 1 of 58
+- Mollie (ashby): 1 of 44
+- Outreach (lever): 1 of 17
 - Reddit (greenhouse): 1 of 175
-- Smartsheet (greenhouse): 1 of 84
-- Stripe (greenhouse): 1 of 741
-- Thought Machine (ashby): 1 of 32
+- Thought Machine (ashby): 1 of 31
 - Thunes (greenhouse): 1 of 39
-- Twilio (greenhouse): 1 of 105
-- Workhuman (ashby): 1 of 11
+- Twilio (greenhouse): 1 of 101
+- Workhuman (ashby): 1 of 12
 - Xendit (greenhouse): 1 of 18
 - Zeta (lever): 1 of 37
 

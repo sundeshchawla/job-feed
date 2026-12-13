@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-12T12:21:28.301607+00:00",
- "seconds": 44,
- "rawJobs": 17911,
- "candidates": 1143,
- "kept": 576,
+ "generatedAt": "2026-12-13T10:03:34.779632+00:00",
+ "seconds": 45,
+ "rawJobs": 17910,
+ "candidates": 1132,
+ "kept": 572,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -236,7 +236,7 @@
    ],
    "ok": true,
    "total": 382,
-   "inTarget": 62,
+   "inTarget": 61,
    "error": "",
    "used": {
     "type": "amazon"
@@ -518,7 +518,7 @@
     }
    ],
    "ok": true,
-   "total": 231,
+   "total": 229,
    "inTarget": 13,
    "error": "",
    "used": {
@@ -590,7 +590,7 @@
     }
    ],
    "ok": true,
-   "total": 285,
+   "total": 288,
    "inTarget": 19,
    "error": "",
    "used": {
@@ -653,7 +653,7 @@
     }
    ],
    "ok": true,
-   "total": 162,
+   "total": 164,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 553,
+   "total": 551,
    "inTarget": 11,
    "error": "",
    "used": {
@@ -912,7 +912,7 @@
     }
    ],
    "ok": true,
-   "total": 115,
+   "total": 117,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -939,7 +939,7 @@
     }
    ],
    "ok": true,
-   "total": 243,
+   "total": 245,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1112,7 +1112,7 @@
     }
    ],
    "ok": true,
-   "total": 185,
+   "total": 186,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -1720,7 +1720,7 @@
     }
    ],
    "ok": true,
-   "total": 421,
+   "total": 422,
    "inTarget": 7,
    "error": "",
    "used": {
@@ -2138,7 +2138,7 @@
     }
    ],
    "ok": true,
-   "total": 7,
+   "total": 6,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2405,7 +2405,7 @@
    ],
    "ok": true,
    "total": 450,
-   "inTarget": 22,
+   "inTarget": 20,
    "error": "",
    "used": {
     "slug": "mongodb",
@@ -2422,7 +2422,7 @@
     }
    ],
    "ok": true,
-   "total": 66,
+   "total": 65,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2649,8 +2649,8 @@
     }
    ],
    "ok": true,
-   "total": 344,
-   "inTarget": 25,
+   "total": 342,
+   "inTarget": 24,
    "error": "",
    "used": {
     "slug": "okta",
@@ -2694,7 +2694,7 @@
     }
    ],
    "ok": true,
-   "total": 905,
+   "total": 904,
    "inTarget": 10,
    "error": "",
    "used": {
@@ -2851,7 +2851,7 @@
     }
    ],
    "ok": true,
-   "total": 131,
+   "total": 130,
    "inTarget": 5,
    "error": "",
    "used": {
@@ -3170,7 +3170,7 @@
     }
    ],
    "ok": true,
-   "total": 474,
+   "total": 472,
    "inTarget": 33,
    "error": "",
    "used": {
@@ -3514,7 +3514,7 @@
     }
    ],
    "ok": true,
-   "total": 734,
+   "total": 732,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -3875,7 +3875,7 @@
     }
    ],
    "ok": true,
-   "total": 109,
+   "total": 111,
    "inTarget": 1,
    "error": "",
    "used": {

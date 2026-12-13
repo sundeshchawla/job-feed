@@ -1,56 +1,56 @@
-# Job feed - 2026-12-12 12:21 UTC
+# Job feed - 2026-12-13 10:03 UTC
 
-Boards read: 129 of 339 - raw jobs 17911 - after title/location/date filters 1143 - kept 576
+Boards read: 129 of 339 - raw jobs 17910 - after title/location/date filters 1132 - kept 572
 
 | Country | Jobs |
 |---|---|
 | ae | 11 |
-| au | 18 |
+| au | 17 |
 | ca | 103 |
 | ch | 17 |
 | ie | 64 |
-| in | 86 |
+| in | 85 |
 | lu | 4 |
 | nl | 8 |
 | sg | 38 |
 | uk | 78 |
-| us | 149 |
+| us | 147 |
 
 ## Boards with jobs kept
 
 - Google (google): 63 of 187
-- Amazon (amazon): 62 of 382
+- Amazon (amazon): 61 of 382
 - JPMorgan Chase (oracle): 40 of 300
-- Salesforce (workday): 33 of 474
+- Salesforce (workday): 33 of 472
 - Oracle (oracle): 30 of 300
-- Okta (greenhouse): 25 of 344
+- Okta (greenhouse): 24 of 342
 - Elastic (greenhouse): 23 of 347
-- MongoDB (greenhouse): 22 of 450
-- Brex (greenhouse): 19 of 285
+- MongoDB (greenhouse): 20 of 450
+- Brex (greenhouse): 19 of 288
 - Airwallex (ashby): 17 of 526
 - Atlassian (atlassian): 17 of 202
 - Xero (ashby): 15 of 95
-- Binance (greenhouse): 13 of 231
+- Binance (greenhouse): 13 of 229
 - Affirm (greenhouse): 12 of 222
-- Cloudflare (greenhouse): 11 of 553
-- OpenAI (ashby): 10 of 905
+- Cloudflare (greenhouse): 11 of 551
+- OpenAI (ashby): 10 of 904
 - Toast (greenhouse): 10 of 268
-- Bybit (greenhouse): 8 of 162
+- Bybit (greenhouse): 8 of 164
 - Dropbox (greenhouse): 8 of 91
 - Robinhood (greenhouse): 8 of 188
 - Snowflake (ashby): 8 of 411
-- Grab (smartrecruiters): 7 of 421
+- Grab (smartrecruiters): 7 of 422
 - Anthropic (greenhouse): 6 of 718
 - Faire (greenhouse): 6 of 71
 - Arhs (smartrecruiters): 5 of 74
-- Pinterest (greenhouse): 5 of 131
+- Pinterest (greenhouse): 5 of 130
 - Benevity (ashby): 4 of 30
 - Datadog (greenhouse): 4 of 405
-- Deliveroo (greenhouse): 4 of 185
+- Deliveroo (greenhouse): 4 of 186
 - Flow Traders (greenhouse): 4 of 43
 - Plaid (ashby): 4 of 139
 - Rubrik (greenhouse): 4 of 230
-- Stripe (greenhouse): 4 of 734
+- Stripe (greenhouse): 4 of 732
 - 1Password (ashby): 3 of 64
 - Asana (greenhouse): 3 of 116
 - Databricks (greenhouse): 3 of 802
@@ -81,7 +81,7 @@ Boards read: 129 of 339 - raw jobs 17911 - after title/location/date filters 114
 - Thought Machine (ashby): 1 of 28
 - Thunes (greenhouse): 1 of 42
 - Tide (greenhouse): 1 of 88
-- Twilio (greenhouse): 1 of 109
+- Twilio (greenhouse): 1 of 111
 - Workhuman (ashby): 1 of 15
 - Xendit (greenhouse): 1 of 17
 - Zopa (lever): 1 of 31

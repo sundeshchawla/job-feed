@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T03:19:00.957730+00:00",
- "seconds": 83,
- "rawJobs": 17507,
- "candidates": 1047,
- "kept": 527,
+ "generatedAt": "2026-12-18T02:28:48.958871+00:00",
+ "seconds": 35,
+ "rawJobs": 17214,
+ "candidates": 991,
+ "kept": 498,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -15,7 +15,7 @@
     }
    ],
    "ok": true,
-   "total": 60,
+   "total": 59,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -25,7 +25,7 @@
   },
   "ABN AMRO": {
    "company": "ABN AMRO",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -50,7 +50,7 @@
   },
   "Ada": {
    "company": "Ada",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -59,7 +59,7 @@
   },
   "ADCB": {
    "company": "ADCB",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -84,7 +84,7 @@
   },
   "Advance.ai": {
    "company": "Advance.ai",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -101,7 +101,7 @@
     }
    ],
    "ok": true,
-   "total": 228,
+   "total": 219,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -119,7 +119,7 @@
     }
    ],
    "ok": true,
-   "total": 218,
+   "total": 215,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -137,7 +137,7 @@
     }
    ],
    "ok": true,
-   "total": 174,
+   "total": 171,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -147,7 +147,7 @@
   },
   "Ahrefs": {
    "company": "Ahrefs",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -164,7 +164,7 @@
     }
    ],
    "ok": true,
-   "total": 176,
+   "total": 180,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -200,8 +200,8 @@
     }
    ],
    "ok": true,
-   "total": 528,
-   "inTarget": 16,
+   "total": 530,
+   "inTarget": 15,
    "error": "",
    "used": {
     "slug": "airwallex",
@@ -210,7 +210,7 @@
   },
   "AlphaGrep": {
    "company": "AlphaGrep",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -219,7 +219,7 @@
   },
   "Alpian": {
    "company": "Alpian",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -235,7 +235,7 @@
     }
    ],
    "ok": true,
-   "total": 389,
+   "total": 394,
    "inTarget": 62,
    "error": "",
    "used": {
@@ -244,7 +244,7 @@
   },
   "Anghami": {
    "company": "Anghami",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 720,
+   "total": 721,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -271,7 +271,7 @@
   },
   "Apple": {
    "company": "Apple",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -280,7 +280,7 @@
   },
   "ApplyBoard": {
    "company": "ApplyBoard",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -289,7 +289,7 @@
   },
   "ArcelorMittal": {
    "company": "ArcelorMittal",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -298,7 +298,7 @@
   },
   "Arcesium": {
    "company": "Arcesium",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -315,7 +315,7 @@
     }
    ],
    "ok": true,
-   "total": 69,
+   "total": 71,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -333,7 +333,7 @@
     }
    ],
    "ok": true,
-   "total": 119,
+   "total": 116,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -343,7 +343,7 @@
   },
   "ASML": {
    "company": "ASML",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -352,7 +352,7 @@
   },
   "Aspire": {
    "company": "Aspire",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -386,8 +386,8 @@
     }
    ],
    "ok": true,
-   "total": 208,
-   "inTarget": 18,
+   "total": 0,
+   "inTarget": 0,
    "error": "",
    "used": {
     "type": "atlassian"
@@ -395,7 +395,7 @@
   },
   "Auth0": {
    "company": "Auth0",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -404,7 +404,7 @@
   },
   "Avalara": {
    "company": "Avalara",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -413,7 +413,7 @@
   },
   "Avaloq": {
    "company": "Avaloq",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -422,7 +422,7 @@
   },
   "Backbase": {
    "company": "Backbase",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -431,7 +431,7 @@
   },
   "Banque de Luxembourg": {
    "company": "Banque de Luxembourg",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -456,7 +456,7 @@
   },
   "Bayut": {
    "company": "Bayut",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -465,7 +465,7 @@
   },
   "Beekeeper": {
    "company": "Beekeeper",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -482,7 +482,7 @@
     }
    ],
    "ok": true,
-   "total": 24,
+   "total": 18,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -492,7 +492,7 @@
   },
   "BGL BNP Paribas": {
    "company": "BGL BNP Paribas",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -501,7 +501,7 @@
   },
   "BIL": {
    "company": "BIL",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -518,8 +518,8 @@
     }
    ],
    "ok": true,
-   "total": 234,
-   "inTarget": 13,
+   "total": 235,
+   "inTarget": 15,
    "error": "",
    "used": {
     "slug": "binance",
@@ -536,7 +536,7 @@
     }
    ],
    "ok": true,
-   "total": 174,
+   "total": 171,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -546,7 +546,7 @@
   },
   "Bloomberg": {
    "company": "Bloomberg",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -555,7 +555,7 @@
   },
   "BMO": {
    "company": "BMO",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -564,7 +564,7 @@
   },
   "Bol": {
    "company": "Bol",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -600,7 +600,7 @@
   },
   "BrowserStack": {
    "company": "BrowserStack",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -653,8 +653,8 @@
     }
    ],
    "ok": true,
-   "total": 169,
-   "inTarget": 12,
+   "total": 170,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "bybit",
@@ -708,7 +708,7 @@
   },
   "Capgemini": {
    "company": "Capgemini",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -735,7 +735,7 @@
   },
   "Cargolux": {
    "company": "Cargolux",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -744,7 +744,7 @@
   },
   "Carousell": {
    "company": "Carousell",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -761,7 +761,7 @@
     }
    ],
    "ok": true,
-   "total": 23,
+   "total": 22,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -771,7 +771,7 @@
   },
   "Chalhoub Group": {
    "company": "Chalhoub Group",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -780,7 +780,7 @@
   },
   "Chargebee": {
    "company": "Chargebee",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -789,7 +789,7 @@
   },
   "Checkout.com": {
    "company": "Checkout.com",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -798,7 +798,7 @@
   },
   "CIBC": {
    "company": "CIBC",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -807,7 +807,7 @@
   },
   "Cisco": {
    "company": "Cisco",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -832,7 +832,7 @@
   },
   "ClearScore": {
    "company": "ClearScore",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -841,7 +841,7 @@
   },
   "Clearstream": {
    "company": "Clearstream",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -868,7 +868,7 @@
   },
   "Clio": {
    "company": "Clio",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 558,
+   "total": 555,
    "inTarget": 11,
    "error": "",
    "used": {
@@ -895,7 +895,7 @@
   },
   "Cognizant": {
    "company": "Cognizant",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -912,7 +912,7 @@
     }
    ],
    "ok": true,
-   "total": 127,
+   "total": 130,
    "inTarget": 5,
    "error": "",
    "used": {
@@ -922,7 +922,7 @@
   },
   "Cohesity": {
    "company": "Cohesity",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -939,7 +939,7 @@
     }
    ],
    "ok": true,
-   "total": 225,
+   "total": 223,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -949,7 +949,7 @@
   },
   "Commonwealth Bank": {
    "company": "Commonwealth Bank",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -958,7 +958,7 @@
   },
   "Confluent": {
    "company": "Confluent",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -985,7 +985,7 @@
   },
   "Core42": {
    "company": "Core42",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1003,7 +1003,7 @@
     }
    ],
    "ok": true,
-   "total": 9,
+   "total": 13,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1014,7 +1014,7 @@
   },
   "Crypto.com": {
    "company": "Crypto.com",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1031,7 +1031,7 @@
     }
    ],
    "ok": true,
-   "total": 21,
+   "total": 22,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1041,7 +1041,7 @@
   },
   "Dapper Labs": {
    "company": "Dapper Labs",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1058,8 +1058,8 @@
     }
    ],
    "ok": true,
-   "total": 778,
-   "inTarget": 4,
+   "total": 753,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "databricks",
@@ -1076,8 +1076,8 @@
     }
    ],
    "ok": true,
-   "total": 400,
-   "inTarget": 4,
+   "total": 404,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "datadog",
@@ -1086,7 +1086,7 @@
   },
   "DBS": {
    "company": "DBS",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1095,7 +1095,7 @@
   },
   "DE Shaw": {
    "company": "DE Shaw",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1112,7 +1112,7 @@
     }
    ],
    "ok": true,
-   "total": 187,
+   "total": 190,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1122,7 +1122,7 @@
   },
   "Deloitte": {
    "company": "Deloitte",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1131,7 +1131,7 @@
   },
   "Deloitte Consulting": {
    "company": "Deloitte Consulting",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1160,7 +1160,7 @@
   },
   "Deriv": {
    "company": "Deriv",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1185,7 +1185,7 @@
   },
   "Deutsche Borse": {
    "company": "Deutsche Borse",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1194,7 +1194,7 @@
   },
   "Digitec Galaxus": {
    "company": "Digitec Galaxus",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1211,7 +1211,7 @@
     }
    ],
    "ok": true,
-   "total": 25,
+   "total": 24,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -1221,7 +1221,7 @@
   },
   "Docusign": {
    "company": "Docusign",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1230,7 +1230,7 @@
   },
   "Doodle": {
    "company": "Doodle",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1239,7 +1239,7 @@
   },
   "DoorDash": {
    "company": "DoorDash",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1266,7 +1266,7 @@
   },
   "Dubizzle": {
    "company": "Dubizzle",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1275,7 +1275,7 @@
   },
   "Dubizzle Group": {
    "company": "Dubizzle Group",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1292,7 +1292,7 @@
     }
    ],
    "ok": true,
-   "total": 188,
+   "total": 186,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1310,7 +1310,7 @@
     }
    ],
    "ok": true,
-   "total": 310,
+   "total": 311,
    "inTarget": 22,
    "error": "",
    "used": {
@@ -1320,7 +1320,7 @@
   },
   "Emirates Group IT": {
    "company": "Emirates Group IT",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1329,7 +1329,7 @@
   },
   "Emirates NBD": {
    "company": "Emirates NBD",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1338,7 +1338,7 @@
   },
   "Employment Hero": {
    "company": "Employment Hero",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1347,7 +1347,7 @@
   },
   "Endowus": {
    "company": "Endowus",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1356,7 +1356,7 @@
   },
   "Envato": {
    "company": "Envato",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1365,7 +1365,7 @@
   },
   "Ernst & Young": {
    "company": "Ernst & Young",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1374,7 +1374,7 @@
   },
   "Etsy": {
    "company": "Etsy",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1383,7 +1383,7 @@
   },
   "Expedia": {
    "company": "Expedia",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1401,7 +1401,7 @@
   },
   "F5": {
    "company": "F5",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1410,7 +1410,7 @@
   },
   "FAB": {
    "company": "FAB",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1427,8 +1427,8 @@
     }
    ],
    "ok": true,
-   "total": 70,
-   "inTarget": 7,
+   "total": 64,
+   "inTarget": 5,
    "error": "",
    "used": {
     "slug": "faire",
@@ -1437,7 +1437,7 @@
   },
   "Fenergo": {
    "company": "Fenergo",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1479,7 +1479,7 @@
     }
    ],
    "ok": true,
-   "total": 154,
+   "total": 155,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1497,7 +1497,7 @@
     }
    ],
    "ok": true,
-   "total": 229,
+   "total": 230,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1525,7 +1525,7 @@
   },
   "Flipkart": {
    "company": "Flipkart",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1570,7 +1570,7 @@
   },
   "Framer": {
    "company": "Framer",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1587,7 +1587,7 @@
     }
    ],
    "ok": true,
-   "total": 114,
+   "total": 116,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1605,7 +1605,7 @@
     }
    ],
    "ok": true,
-   "total": 13,
+   "total": 10,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1622,14 +1622,18 @@
      "type": "workable"
     }
    ],
-   "ok": false,
-   "total": 0,
+   "ok": true,
+   "total": 10,
    "inTarget": 0,
-   "error": "workable: HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "",
+   "used": {
+    "slug": "fundingsocieties",
+    "type": "workable"
+   }
   },
   "G42": {
    "company": "G42",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1656,7 +1660,7 @@
    ],
    "ok": true,
    "total": 26,
-   "inTarget": 1,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "gocardless",
@@ -1665,7 +1669,7 @@
   },
   "Gojek": {
    "company": "Gojek",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1674,7 +1678,7 @@
   },
   "Goldman Sachs": {
    "company": "Goldman Sachs",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1683,7 +1687,7 @@
   },
   "Goodyear": {
    "company": "Goodyear",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1699,8 +1703,8 @@
     }
    ],
    "ok": true,
-   "total": 178,
-   "inTarget": 54,
+   "total": 179,
+   "inTarget": 57,
    "error": "",
    "used": {
     "type": "google"
@@ -1716,7 +1720,7 @@
     }
    ],
    "ok": true,
-   "total": 417,
+   "total": 410,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -1734,7 +1738,7 @@
     }
    ],
    "ok": true,
-   "total": 10,
+   "total": 11,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1752,8 +1756,8 @@
     }
    ],
    "ok": true,
-   "total": 89,
-   "inTarget": 2,
+   "total": 79,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "gusto",
@@ -1762,7 +1766,7 @@
   },
   "Harness": {
    "company": "Harness",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1771,7 +1775,7 @@
   },
   "HCL": {
    "company": "HCL",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1780,7 +1784,7 @@
   },
   "HCL America": {
    "company": "HCL America",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1789,7 +1793,7 @@
   },
   "HCLTech": {
    "company": "HCLTech",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1798,7 +1802,7 @@
   },
   "Highspot": {
    "company": "Highspot",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1807,7 +1811,7 @@
   },
   "Hitachi Energy": {
    "company": "Hitachi Energy",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1824,7 +1828,7 @@
     }
    ],
    "ok": true,
-   "total": 19,
+   "total": 18,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1843,7 +1847,7 @@
   },
   "HubSpot": {
    "company": "HubSpot",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1852,7 +1856,7 @@
   },
   "Huspy": {
    "company": "Huspy",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1861,7 +1865,7 @@
   },
   "Icertis": {
    "company": "Icertis",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1878,7 +1882,7 @@
     }
    ],
    "ok": true,
-   "total": 138,
+   "total": 135,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1896,7 +1900,7 @@
     }
    ],
    "ok": true,
-   "total": 138,
+   "total": 135,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1926,7 +1930,7 @@
   },
   "Indeed": {
    "company": "Indeed",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1935,7 +1939,7 @@
   },
   "Infosys": {
    "company": "Infosys",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1944,7 +1948,7 @@
   },
   "ING": {
    "company": "ING",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1961,8 +1965,8 @@
     }
    ],
    "ok": true,
-   "total": 101,
-   "inTarget": 4,
+   "total": 89,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "instacart",
@@ -1979,8 +1983,8 @@
     }
    ],
    "ok": true,
-   "total": 151,
-   "inTarget": 2,
+   "total": 155,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "intercom",
@@ -1989,7 +1993,7 @@
   },
   "Intuit": {
    "company": "Intuit",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -1998,7 +2002,7 @@
   },
   "John Deere Financial": {
    "company": "John Deere Financial",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2040,7 +2044,7 @@
   },
   "Julius Baer": {
    "company": "Julius Baer",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2058,7 +2062,7 @@
   },
   "Juspay": {
    "company": "Juspay",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2085,7 +2089,7 @@
   },
   "Kitopi": {
    "company": "Kitopi",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2112,7 +2116,7 @@
   },
   "KPMG": {
    "company": "KPMG",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2180,7 +2184,7 @@
   },
   "Linktree": {
    "company": "Linktree",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2197,7 +2201,7 @@
     }
    ],
    "ok": true,
-   "total": 144,
+   "total": 148,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -2207,7 +2211,7 @@
   },
   "Macquarie": {
    "company": "Macquarie",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2216,7 +2220,7 @@
   },
   "Macquarie Group": {
    "company": "Macquarie Group",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2225,7 +2229,7 @@
   },
   "Mambu": {
    "company": "Mambu",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2261,7 +2265,7 @@
   },
   "Mashreq": {
    "company": "Mashreq",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2295,7 +2299,7 @@
     }
    ],
    "ok": true,
-   "total": 64,
+   "total": 63,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2306,7 +2310,7 @@
   },
   "Messagebird": {
    "company": "Messagebird",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2341,7 +2345,7 @@
     }
    ],
    "ok": true,
-   "total": 11,
+   "total": 10,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2359,7 +2363,7 @@
     }
    ],
    "ok": true,
-   "total": 42,
+   "total": 39,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2395,8 +2399,8 @@
     }
    ],
    "ok": true,
-   "total": 448,
-   "inTarget": 20,
+   "total": 450,
+   "inTarget": 21,
    "error": "",
    "used": {
     "slug": "mongodb",
@@ -2440,7 +2444,7 @@
     }
    ],
    "ok": true,
-   "total": 19,
+   "total": 15,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2450,7 +2454,7 @@
   },
   "NatWest": {
    "company": "NatWest",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2459,7 +2463,7 @@
   },
   "Netflix": {
    "company": "Netflix",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2476,7 +2480,7 @@
     }
    ],
    "ok": true,
-   "total": 56,
+   "total": 52,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2515,7 +2519,7 @@
     }
    ],
    "ok": true,
-   "total": 39,
+   "total": 40,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2526,7 +2530,7 @@
   },
   "Noon": {
    "company": "Noon",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2543,7 +2547,7 @@
     }
    ],
    "ok": true,
-   "total": 171,
+   "total": 172,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2553,7 +2557,7 @@
   },
   "Nutanix": {
    "company": "Nutanix",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2578,7 +2582,7 @@
   },
   "Ocado": {
    "company": "Ocado",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2587,7 +2591,7 @@
   },
   "OCBC": {
    "company": "OCBC",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2596,7 +2600,7 @@
   },
   "Octopus Energy": {
    "company": "Octopus Energy",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2623,7 +2627,7 @@
   },
   "Ohpen": {
    "company": "Ohpen",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2658,8 +2662,8 @@
     }
    ],
    "ok": true,
-   "total": 408,
-   "inTarget": 3,
+   "total": 412,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "okx",
@@ -2668,7 +2672,7 @@
   },
   "On": {
    "company": "On",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2685,8 +2689,8 @@
     }
    ],
    "ok": true,
-   "total": 899,
-   "inTarget": 11,
+   "total": 890,
+   "inTarget": 12,
    "error": "",
    "used": {
     "slug": "openai",
@@ -2695,7 +2699,7 @@
   },
   "Optiver": {
    "company": "Optiver",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2733,7 +2737,7 @@
     }
    ],
    "ok": true,
-   "total": 16,
+   "total": 15,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -2752,7 +2756,7 @@
     }
    ],
    "ok": true,
-   "total": 10,
+   "total": 9,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2771,7 +2775,7 @@
     }
    ],
    "ok": true,
-   "total": 312,
+   "total": 314,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2807,7 +2811,7 @@
   },
   "PhonePe": {
    "company": "PhonePe",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2825,7 +2829,7 @@
   },
   "Pictet": {
    "company": "Pictet",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2842,8 +2846,8 @@
     }
    ],
    "ok": true,
-   "total": 132,
-   "inTarget": 5,
+   "total": 130,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "pinterest",
@@ -2870,7 +2874,7 @@
   },
   "POST Luxembourg": {
    "company": "POST Luxembourg",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2879,7 +2883,7 @@
   },
   "Postman": {
    "company": "Postman",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2888,7 +2892,7 @@
   },
   "Presight": {
    "company": "Presight",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2897,7 +2901,7 @@
   },
   "Property Finder": {
    "company": "Property Finder",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2906,7 +2910,7 @@
   },
   "PropertyGuru": {
    "company": "PropertyGuru",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2933,7 +2937,7 @@
   },
   "PwC": {
    "company": "PwC",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2960,7 +2964,7 @@
   },
   "Rabobank": {
    "company": "Rabobank",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2977,7 +2981,7 @@
     }
    ],
    "ok": true,
-   "total": 185,
+   "total": 183,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -2987,7 +2991,7 @@
   },
   "Rapyd": {
    "company": "Rapyd",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -2996,7 +3000,7 @@
   },
   "Razorpay": {
    "company": "Razorpay",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3005,7 +3009,7 @@
   },
   "RBC": {
    "company": "RBC",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3014,7 +3018,7 @@
   },
   "REA Group": {
    "company": "REA Group",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3031,7 +3035,7 @@
     }
    ],
    "ok": true,
-   "total": 180,
+   "total": 175,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3041,7 +3045,7 @@
   },
   "Redfin": {
    "company": "Redfin",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3050,7 +3054,7 @@
   },
   "Remitly": {
    "company": "Remitly",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3059,7 +3063,7 @@
   },
   "Revolut": {
    "company": "Revolut",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3068,7 +3072,7 @@
   },
   "Rippling": {
    "company": "Rippling",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3085,8 +3089,8 @@
     }
    ],
    "ok": true,
-   "total": 212,
-   "inTarget": 18,
+   "total": 214,
+   "inTarget": 17,
    "error": "",
    "used": {
     "slug": "robinhood",
@@ -3095,7 +3099,7 @@
   },
   "Rokt": {
    "company": "Rokt",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3132,8 +3136,8 @@
     }
    ],
    "ok": true,
-   "total": 235,
-   "inTarget": 3,
+   "total": 232,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "rubrik",
@@ -3142,7 +3146,7 @@
   },
   "SafetyCulture": {
    "company": "SafetyCulture",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3161,8 +3165,8 @@
     }
    ],
    "ok": true,
-   "total": 460,
-   "inTarget": 31,
+   "total": 454,
+   "inTarget": 32,
    "error": "",
    "used": {
     "type": "workday",
@@ -3181,8 +3185,8 @@
     }
    ],
    "ok": true,
-   "total": 300,
-   "inTarget": 3,
+   "total": 310,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "samsara",
@@ -3191,7 +3195,7 @@
   },
   "Sarwa": {
    "company": "Sarwa",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3218,7 +3222,7 @@
   },
   "Scotiabank": {
    "company": "Scotiabank",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3227,7 +3231,7 @@
   },
   "Sea": {
    "company": "Sea",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3244,7 +3248,7 @@
     }
    ],
    "ok": true,
-   "total": 55,
+   "total": 54,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3281,7 +3285,7 @@
   },
   "Shopee": {
    "company": "Shopee",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3290,7 +3294,7 @@
   },
   "Shopify": {
    "company": "Shopify",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3299,7 +3303,7 @@
   },
   "Singtel": {
    "company": "Singtel",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3308,7 +3312,7 @@
   },
   "SIX": {
    "company": "SIX",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3317,7 +3321,7 @@
   },
   "SIX Group": {
    "company": "SIX Group",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3326,7 +3330,7 @@
   },
   "Skyscanner": {
    "company": "Skyscanner",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3335,7 +3339,7 @@
   },
   "Smallpdf": {
    "company": "Smallpdf",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3370,8 +3374,8 @@
     }
    ],
    "ok": true,
-   "total": 407,
-   "inTarget": 7,
+   "total": 405,
+   "inTarget": 9,
    "error": "",
    "used": {
     "slug": "snowflake",
@@ -3398,7 +3402,7 @@
   },
   "Sonar": {
    "company": "Sonar",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3427,7 +3431,7 @@
   },
   "Sprinklr": {
    "company": "Sprinklr",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3436,7 +3440,7 @@
   },
   "Spuerkeess": {
    "company": "Spuerkeess",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3453,7 +3457,7 @@
     }
    ],
    "ok": true,
-   "total": 24,
+   "total": 23,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3463,7 +3467,7 @@
   },
   "Starling": {
    "company": "Starling",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3472,7 +3476,7 @@
   },
   "StashAway": {
    "company": "StashAway",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3505,8 +3509,8 @@
     }
    ],
    "ok": true,
-   "total": 737,
-   "inTarget": 4,
+   "total": 742,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "stripe",
@@ -3532,7 +3536,7 @@
     }
    ],
    "ok": true,
-   "total": 135,
+   "total": 132,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3542,7 +3546,7 @@
   },
   "Swiss Life": {
    "company": "Swiss Life",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3551,7 +3555,7 @@
   },
   "Swiss Re": {
    "company": "Swiss Re",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3568,7 +3572,7 @@
     }
    ],
    "ok": true,
-   "total": 42,
+   "total": 43,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3578,7 +3582,7 @@
   },
   "Sygnum": {
    "company": "Sygnum",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3595,7 +3599,7 @@
     }
    ],
    "ok": true,
-   "total": 16,
+   "total": 12,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3605,7 +3609,7 @@
   },
   "T Mobile": {
    "company": "T Mobile",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3614,7 +3618,7 @@
   },
   "Tabby": {
    "company": "Tabby",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3623,7 +3627,7 @@
   },
   "Tableau": {
    "company": "Tableau",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3632,7 +3636,7 @@
   },
   "Talabat": {
    "company": "Talabat",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3641,7 +3645,7 @@
   },
   "Talkwalker": {
    "company": "Talkwalker",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3659,7 +3663,7 @@
   },
   "TD": {
    "company": "TD",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3668,7 +3672,7 @@
   },
   "Teads": {
    "company": "Teads",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3677,7 +3681,7 @@
   },
   "Technology Innovation Institute": {
    "company": "Technology Innovation Institute",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3686,7 +3690,7 @@
   },
   "Temenos": {
    "company": "Temenos",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3703,7 +3707,7 @@
     }
    ],
    "ok": true,
-   "total": 28,
+   "total": 27,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3735,8 +3739,8 @@
     }
    ],
    "ok": true,
-   "total": 38,
-   "inTarget": 1,
+   "total": 37,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "thunes",
@@ -3753,7 +3757,7 @@
     }
    ],
    "ok": true,
-   "total": 91,
+   "total": 89,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3763,7 +3767,7 @@
   },
   "TikTok": {
    "company": "TikTok",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3780,7 +3784,7 @@
     }
    ],
    "ok": true,
-   "total": 37,
+   "total": 33,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3790,7 +3794,7 @@
   },
   "Tiqets": {
    "company": "Tiqets",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3817,7 +3821,7 @@
   },
   "Tower": {
    "company": "Tower",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3834,7 +3838,7 @@
     }
    ],
    "ok": true,
-   "total": 90,
+   "total": 89,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3866,7 +3870,7 @@
     }
    ],
    "ok": true,
-   "total": 105,
+   "total": 108,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3876,7 +3880,7 @@
   },
   "Tyro": {
    "company": "Tyro",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3894,7 +3898,7 @@
   },
   "UBS": {
    "company": "UBS",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3917,7 +3921,7 @@
   },
   "Unity": {
    "company": "Unity",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3926,7 +3930,7 @@
   },
   "UOB": {
    "company": "UOB",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3935,7 +3939,7 @@
   },
   "Veeam": {
    "company": "Veeam",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -3989,7 +3993,7 @@
     }
    ],
    "ok": true,
-   "total": 16,
+   "total": 17,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4000,7 +4004,7 @@
   },
   "Wave": {
    "company": "Wave",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4017,7 +4021,7 @@
     }
    ],
    "ok": true,
-   "total": 14,
+   "total": 16,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4035,7 +4039,7 @@
     }
    ],
    "ok": true,
-   "total": 138,
+   "total": 140,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4063,7 +4067,7 @@
   },
   "WeTransfer": {
    "company": "WeTransfer",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4072,7 +4076,7 @@
   },
   "Wipro": {
    "company": "Wipro",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4090,7 +4094,7 @@
   },
   "WiseTech": {
    "company": "WiseTech",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4177,8 +4181,8 @@
     }
    ],
    "ok": true,
-   "total": 86,
-   "inTarget": 16,
+   "total": 80,
+   "inTarget": 18,
    "error": "",
    "used": {
     "slug": "xero",
@@ -4187,7 +4191,7 @@
   },
   "Yokoy": {
    "company": "Yokoy",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4196,7 +4200,7 @@
   },
   "Zalando": {
    "company": "Zalando",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4205,7 +4209,7 @@
   },
   "Zendesk": {
    "company": "Zendesk",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4214,7 +4218,7 @@
   },
   "Zepto": {
    "company": "Zepto",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4261,7 +4265,7 @@
   },
   "Zillow": {
    "company": "Zillow",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4279,7 +4283,7 @@
   },
   "Zomato": {
    "company": "Zomato",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,
@@ -4297,7 +4301,7 @@
     }
    ],
    "ok": true,
-   "total": 31,
+   "total": 29,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -4308,7 +4312,7 @@
   },
   "Zurcher Kantonalbank": {
    "company": "Zurcher Kantonalbank",
-   "how": "not-found",
+   "how": "cached-miss",
    "boards": [],
    "ok": false,
    "total": 0,

@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-18T02:28:48.958871+00:00",
- "seconds": 35,
- "rawJobs": 17214,
- "candidates": 991,
- "kept": 498,
+ "generatedAt": "2026-12-19T02:18:37.613936+00:00",
+ "seconds": 32,
+ "rawJobs": 17274,
+ "candidates": 978,
+ "kept": 502,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -15,8 +15,8 @@
     }
    ],
    "ok": true,
-   "total": 59,
-   "inTarget": 3,
+   "total": 62,
+   "inTarget": 5,
    "error": "",
    "used": {
     "slug": "1password",
@@ -101,7 +101,7 @@
     }
    ],
    "ok": true,
-   "total": 219,
+   "total": 207,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -119,8 +119,8 @@
     }
    ],
    "ok": true,
-   "total": 215,
-   "inTarget": 8,
+   "total": 219,
+   "inTarget": 7,
    "error": "",
    "used": {
     "slug": "affirm",
@@ -137,8 +137,8 @@
     }
    ],
    "ok": true,
-   "total": 171,
-   "inTarget": 0,
+   "total": 178,
+   "inTarget": 4,
    "error": "",
    "used": {
     "type": "greenhouse",
@@ -164,8 +164,8 @@
     }
    ],
    "ok": true,
-   "total": 180,
-   "inTarget": 4,
+   "total": 189,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "airbnb",
@@ -200,7 +200,7 @@
     }
    ],
    "ok": true,
-   "total": 530,
+   "total": 521,
    "inTarget": 15,
    "error": "",
    "used": {
@@ -235,7 +235,7 @@
     }
    ],
    "ok": true,
-   "total": 394,
+   "total": 399,
    "inTarget": 62,
    "error": "",
    "used": {
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 721,
+   "total": 727,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -315,7 +315,7 @@
     }
    ],
    "ok": true,
-   "total": 71,
+   "total": 72,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -482,7 +482,7 @@
     }
    ],
    "ok": true,
-   "total": 18,
+   "total": 20,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -518,8 +518,8 @@
     }
    ],
    "ok": true,
-   "total": 235,
-   "inTarget": 15,
+   "total": 232,
+   "inTarget": 14,
    "error": "",
    "used": {
     "slug": "binance",
@@ -536,7 +536,7 @@
     }
    ],
    "ok": true,
-   "total": 171,
+   "total": 178,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -590,7 +590,7 @@
     }
    ],
    "ok": true,
-   "total": 274,
+   "total": 283,
    "inTarget": 11,
    "error": "",
    "used": {
@@ -653,8 +653,8 @@
     }
    ],
    "ok": true,
-   "total": 170,
-   "inTarget": 3,
+   "total": 168,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "bybit",
@@ -698,7 +698,7 @@
     }
    ],
    "ok": true,
-   "total": 41,
+   "total": 39,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 555,
+   "total": 563,
    "inTarget": 11,
    "error": "",
    "used": {
@@ -912,7 +912,7 @@
     }
    ],
    "ok": true,
-   "total": 130,
+   "total": 134,
    "inTarget": 5,
    "error": "",
    "used": {
@@ -939,7 +939,7 @@
     }
    ],
    "ok": true,
-   "total": 223,
+   "total": 221,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1003,7 +1003,7 @@
     }
    ],
    "ok": true,
-   "total": 13,
+   "total": 14,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1031,7 +1031,7 @@
     }
    ],
    "ok": true,
-   "total": 22,
+   "total": 21,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1058,8 +1058,8 @@
     }
    ],
    "ok": true,
-   "total": 753,
-   "inTarget": 3,
+   "total": 746,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "databricks",
@@ -1076,8 +1076,8 @@
     }
    ],
    "ok": true,
-   "total": 404,
-   "inTarget": 3,
+   "total": 392,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "datadog",
@@ -1112,7 +1112,7 @@
     }
    ],
    "ok": true,
-   "total": 190,
+   "total": 188,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1211,7 +1211,7 @@
     }
    ],
    "ok": true,
-   "total": 24,
+   "total": 23,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -1256,7 +1256,7 @@
     }
    ],
    "ok": true,
-   "total": 81,
+   "total": 78,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1310,8 +1310,8 @@
     }
    ],
    "ok": true,
-   "total": 311,
-   "inTarget": 22,
+   "total": 324,
+   "inTarget": 26,
    "error": "",
    "used": {
     "slug": "elastic",
@@ -1427,8 +1427,8 @@
     }
    ],
    "ok": true,
-   "total": 64,
-   "inTarget": 5,
+   "total": 69,
+   "inTarget": 7,
    "error": "",
    "used": {
     "slug": "faire",
@@ -1479,7 +1479,7 @@
     }
    ],
    "ok": true,
-   "total": 155,
+   "total": 152,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1497,7 +1497,7 @@
     }
    ],
    "ok": true,
-   "total": 230,
+   "total": 226,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1515,7 +1515,7 @@
     }
    ],
    "ok": true,
-   "total": 10,
+   "total": 11,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1542,7 +1542,7 @@
     }
    ],
    "ok": true,
-   "total": 20,
+   "total": 19,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1560,7 +1560,7 @@
     }
    ],
    "ok": true,
-   "total": 41,
+   "total": 43,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -1605,7 +1605,7 @@
     }
    ],
    "ok": true,
-   "total": 10,
+   "total": 11,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1622,14 +1622,10 @@
      "type": "workable"
     }
    ],
-   "ok": true,
-   "total": 10,
+   "ok": false,
+   "total": 0,
    "inTarget": 0,
-   "error": "",
-   "used": {
-    "slug": "fundingsocieties",
-    "type": "workable"
-   }
+   "error": "workable: HTTPError: HTTP Error 429: Too Many Requests"
   },
   "G42": {
    "company": "G42",
@@ -1659,7 +1655,7 @@
     }
    ],
    "ok": true,
-   "total": 26,
+   "total": 27,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1704,7 +1700,7 @@
    ],
    "ok": true,
    "total": 179,
-   "inTarget": 57,
+   "inTarget": 59,
    "error": "",
    "used": {
     "type": "google"
@@ -1720,8 +1716,8 @@
     }
    ],
    "ok": true,
-   "total": 410,
-   "inTarget": 8,
+   "total": 413,
+   "inTarget": 7,
    "error": "",
    "used": {
     "slug": "grab",
@@ -1738,7 +1734,7 @@
     }
    ],
    "ok": true,
-   "total": 11,
+   "total": 10,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1756,7 +1752,7 @@
     }
    ],
    "ok": true,
-   "total": 79,
+   "total": 83,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1965,7 +1961,7 @@
     }
    ],
    "ok": true,
-   "total": 89,
+   "total": 82,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -1983,7 +1979,7 @@
     }
    ],
    "ok": true,
-   "total": 155,
+   "total": 160,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -2106,7 +2102,7 @@
     }
    ],
    "ok": true,
-   "total": 5,
+   "total": 4,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2201,8 +2197,8 @@
     }
    ],
    "ok": true,
-   "total": 148,
-   "inTarget": 3,
+   "total": 141,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "lyft",
@@ -2299,7 +2295,7 @@
     }
    ],
    "ok": true,
-   "total": 63,
+   "total": 64,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2363,7 +2359,7 @@
     }
    ],
    "ok": true,
-   "total": 39,
+   "total": 41,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2399,7 +2395,7 @@
     }
    ],
    "ok": true,
-   "total": 450,
+   "total": 455,
    "inTarget": 21,
    "error": "",
    "used": {
@@ -2417,7 +2413,7 @@
     }
    ],
    "ok": true,
-   "total": 63,
+   "total": 58,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2444,7 +2440,7 @@
     }
    ],
    "ok": true,
-   "total": 15,
+   "total": 17,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2480,7 +2476,7 @@
     }
    ],
    "ok": true,
-   "total": 52,
+   "total": 55,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2547,7 +2543,7 @@
     }
    ],
    "ok": true,
-   "total": 172,
+   "total": 173,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2644,8 +2640,8 @@
     }
    ],
    "ok": true,
-   "total": 338,
-   "inTarget": 28,
+   "total": 331,
+   "inTarget": 27,
    "error": "",
    "used": {
     "slug": "okta",
@@ -2662,7 +2658,7 @@
     }
    ],
    "ok": true,
-   "total": 412,
+   "total": 413,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2689,8 +2685,8 @@
     }
    ],
    "ok": true,
-   "total": 890,
-   "inTarget": 12,
+   "total": 908,
+   "inTarget": 13,
    "error": "",
    "used": {
     "slug": "openai",
@@ -2718,7 +2714,7 @@
    ],
    "ok": true,
    "total": 300,
-   "inTarget": 29,
+   "inTarget": 28,
    "error": "",
    "used": {
     "type": "oracle",
@@ -2756,7 +2752,7 @@
     }
    ],
    "ok": true,
-   "total": 9,
+   "total": 8,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2775,7 +2771,7 @@
     }
    ],
    "ok": true,
-   "total": 314,
+   "total": 315,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2846,7 +2842,7 @@
     }
    ],
    "ok": true,
-   "total": 130,
+   "total": 129,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -2864,8 +2860,8 @@
     }
    ],
    "ok": true,
-   "total": 133,
-   "inTarget": 4,
+   "total": 129,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "plaid",
@@ -2927,7 +2923,7 @@
     }
    ],
    "ok": true,
-   "total": 44,
+   "total": 42,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2954,7 +2950,7 @@
     }
    ],
    "ok": true,
-   "total": 26,
+   "total": 27,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2981,7 +2977,7 @@
     }
    ],
    "ok": true,
-   "total": 183,
+   "total": 179,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3035,7 +3031,7 @@
     }
    ],
    "ok": true,
-   "total": 175,
+   "total": 176,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3117,7 +3113,7 @@
     }
    ],
    "ok": true,
-   "total": 13,
+   "total": 12,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3136,7 +3132,7 @@
     }
    ],
    "ok": true,
-   "total": 232,
+   "total": 241,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -3165,8 +3161,8 @@
     }
    ],
    "ok": true,
-   "total": 454,
-   "inTarget": 32,
+   "total": 448,
+   "inTarget": 29,
    "error": "",
    "used": {
     "type": "workday",
@@ -3185,8 +3181,8 @@
     }
    ],
    "ok": true,
-   "total": 310,
-   "inTarget": 2,
+   "total": 312,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "samsara",
@@ -3212,7 +3208,7 @@
     }
    ],
    "ok": true,
-   "total": 10,
+   "total": 12,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3356,7 +3352,7 @@
     }
    ],
    "ok": true,
-   "total": 78,
+   "total": 80,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3374,8 +3370,8 @@
     }
    ],
    "ok": true,
-   "total": 405,
-   "inTarget": 9,
+   "total": 404,
+   "inTarget": 8,
    "error": "",
    "used": {
     "slug": "snowflake",
@@ -3392,8 +3388,8 @@
     }
    ],
    "ok": true,
-   "total": 35,
-   "inTarget": 3,
+   "total": 37,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "snyk",
@@ -3457,7 +3453,7 @@
     }
    ],
    "ok": true,
-   "total": 23,
+   "total": 20,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3510,7 +3506,7 @@
    ],
    "ok": true,
    "total": 742,
-   "inTarget": 3,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "stripe",
@@ -3536,7 +3532,7 @@
     }
    ],
    "ok": true,
-   "total": 132,
+   "total": 136,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3599,7 +3595,7 @@
     }
    ],
    "ok": true,
-   "total": 12,
+   "total": 11,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3739,7 +3735,7 @@
     }
    ],
    "ok": true,
-   "total": 37,
+   "total": 40,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3757,7 +3753,7 @@
     }
    ],
    "ok": true,
-   "total": 89,
+   "total": 91,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3784,7 +3780,7 @@
     }
    ],
    "ok": true,
-   "total": 33,
+   "total": 32,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3811,8 +3807,8 @@
     }
    ],
    "ok": true,
-   "total": 305,
-   "inTarget": 8,
+   "total": 306,
+   "inTarget": 9,
    "error": "",
    "used": {
     "slug": "toast",
@@ -3870,8 +3866,8 @@
     }
    ],
    "ok": true,
-   "total": 108,
-   "inTarget": 1,
+   "total": 103,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "twilio",
@@ -4039,7 +4035,7 @@
     }
    ],
    "ok": true,
-   "total": 140,
+   "total": 138,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4057,7 +4053,7 @@
     }
    ],
    "ok": true,
-   "total": 20,
+   "total": 21,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -4181,8 +4177,8 @@
     }
    ],
    "ok": true,
-   "total": 80,
-   "inTarget": 18,
+   "total": 107,
+   "inTarget": 19,
    "error": "",
    "used": {
     "slug": "xero",
@@ -4301,7 +4297,7 @@
     }
    ],
    "ok": true,
-   "total": 29,
+   "total": 31,
    "inTarget": 1,
    "error": "",
    "used": {

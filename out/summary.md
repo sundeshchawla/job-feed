@@ -1,89 +1,90 @@
-# Job feed - 2026-12-19 02:18 UTC
+# Job feed - 2026-12-20 01:59 UTC
 
-Boards read: 127 of 339 - raw jobs 17274 - after title/location/date filters 978 - kept 502
+Boards read: 129 of 339 - raw jobs 17576 - after title/location/date filters 1037 - kept 533
 
 | Country | Jobs |
 |---|---|
-| ae | 7 |
+| ae | 6 |
 | au | 18 |
-| ca | 96 |
-| ch | 15 |
-| ie | 52 |
-| in | 70 |
+| ca | 94 |
+| ch | 16 |
+| ie | 55 |
+| in | 80 |
 | lu | 2 |
-| nl | 14 |
-| sg | 36 |
-| uk | 63 |
-| us | 129 |
+| nl | 13 |
+| sg | 40 |
+| uk | 72 |
+| us | 137 |
 
 ## Boards with jobs kept
 
-- Amazon (amazon): 62 of 399
+- Amazon (amazon): 62 of 397
 - Google (google): 59 of 179
-- Salesforce (workday): 29 of 448
+- JPMorgan Chase (oracle): 46 of 300
 - Oracle (oracle): 28 of 300
+- Salesforce (workday): 28 of 448
 - Okta (greenhouse): 27 of 331
 - Elastic (greenhouse): 26 of 324
-- MongoDB (greenhouse): 21 of 455
-- Xero (ashby): 19 of 107
-- Robinhood (greenhouse): 17 of 214
+- Xero (ashby): 19 of 108
+- MongoDB (greenhouse): 17 of 455
+- Robinhood (greenhouse): 17 of 215
 - Airwallex (ashby): 15 of 521
-- Binance (greenhouse): 14 of 232
-- OpenAI (ashby): 13 of 908
+- Binance (greenhouse): 13 of 232
+- OpenAI (ashby): 13 of 906
 - Brex (greenhouse): 11 of 283
-- Cloudflare (greenhouse): 11 of 563
-- Toast (greenhouse): 9 of 306
+- Cloudflare (greenhouse): 9 of 561
 - Snowflake (ashby): 8 of 404
-- Affirm (greenhouse): 7 of 219
+- Toast (greenhouse): 8 of 306
+- Affirm (greenhouse): 7 of 218
 - Faire (greenhouse): 7 of 69
 - Grab (smartrecruiters): 7 of 413
 - 1Password (ashby): 5 of 62
-- Cohere (ashby): 5 of 134
+- Cohere (ashby): 5 of 135
 - Afterpay (greenhouse): 4 of 178
 - Asana (greenhouse): 4 of 116
 - Benevity (ashby): 4 of 20
-- Databricks (greenhouse): 4 of 746
 - Datadog (greenhouse): 4 of 392
 - Flow Traders (greenhouse): 4 of 43
 - Intercom (greenhouse): 4 of 160
-- Stripe (greenhouse): 4 of 742
+- Stripe (greenhouse): 4 of 741
 - Anthropic (greenhouse): 3 of 727
-- Arhs (smartrecruiters): 3 of 72
-- Discord (greenhouse): 3 of 23
+- Databricks (greenhouse): 3 of 745
 - Instacart (greenhouse): 3 of 82
 - Pinterest (greenhouse): 3 of 129
-- Samsara (greenhouse): 3 of 312
 - Smartsheet (greenhouse): 3 of 80
 - Squarespace (greenhouse): 3 of 20
 - Airbnb (greenhouse): 2 of 189
+- Arhs (smartrecruiters): 2 of 72
 - Bybit (greenhouse): 2 of 168
-- Deliveroo (greenhouse): 2 of 188
+- Discord (greenhouse): 2 of 23
 - Dropbox (greenhouse): 2 of 78
 - Flexport (greenhouse): 2 of 226
 - Lyft (greenhouse): 2 of 141
 - Nexthink (smartrecruiters): 2 of 55
-- OKX (greenhouse): 2 of 413
+- OKX (greenhouse): 2 of 412
 - Paddle (ashby): 2 of 8
 - Palantir (lever): 2 of 315
 - Plaid (ashby): 2 of 129
-- Rubrik (greenhouse): 2 of 241
+- Rubrik (greenhouse): 2 of 240
+- Samsara (greenhouse): 2 of 312
 - Snyk (ashby): 2 of 37
 - Wealthsimple (ashby): 2 of 21
-- Zeta (lever): 2 of 32
 - Adyen (greenhouse): 1 of 207
 - Airtasker (ashby): 1 of 6
 - Buildkite (greenhouse): 1 of 18
 - Coinbase (greenhouse): 1 of 221
+- Deliveroo (greenhouse): 1 of 188
 - Freshworks (smartrecruiters): 1 of 116
-- Gusto (greenhouse): 1 of 83
+- Gusto (greenhouse): 1 of 82
 - IMC (greenhouse): 1 of 135
 - Outreach (lever): 1 of 15
-- Ramp (ashby): 1 of 179
-- Reddit (greenhouse): 1 of 176
+- Ramp (ashby): 1 of 183
+- Reddit (greenhouse): 1 of 175
 - Thought Machine (ashby): 1 of 27
-- Tide (greenhouse): 1 of 91
+- Tide (greenhouse): 1 of 90
 - Workhuman (ashby): 1 of 16
 - Xendit (greenhouse): 1 of 17
+- Zeta (lever): 1 of 32
 - Zopa (lever): 1 of 31
 
 ## Not reachable
@@ -168,7 +169,6 @@ Boards read: 127 of 339 - raw jobs 17274 - after title/location/date filters 978
 - Fidelity Technology Group: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Flipkart: no public board found
 - Framer: no public board found
-- Funding Societies: workable: HTTPError: HTTP Error 429: Too Many Requests
 - G42: no public board found
 - Glean: no public board found
 - Gojek: no public board found
@@ -189,7 +189,6 @@ Boards read: 127 of 339 - raw jobs 17274 - after title/location/date filters 978
 - ING: no public board found
 - Intuit: no public board found
 - John Deere Financial: no public board found
-- JPMorgan Chase: oracle: HTTPError: HTTP Error 302: Moved Temporarily
 - Julius Baer: no public board found
 - Jump: no public board found
 - Juspay: no public board found

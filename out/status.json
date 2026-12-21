@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-20T01:59:19.802193+00:00",
- "seconds": 39,
- "rawJobs": 17576,
- "candidates": 1037,
- "kept": 533,
+ "generatedAt": "2026-12-21T02:18:46.510861+00:00",
+ "seconds": 42,
+ "rawJobs": 17567,
+ "candidates": 1020,
+ "kept": 529,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -16,7 +16,7 @@
    ],
    "ok": true,
    "total": 62,
-   "inTarget": 5,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "1password",
@@ -164,7 +164,7 @@
     }
    ],
    "ok": true,
-   "total": 189,
+   "total": 190,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -182,7 +182,7 @@
     }
    ],
    "ok": true,
-   "total": 6,
+   "total": 5,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -201,7 +201,7 @@
    ],
    "ok": true,
    "total": 521,
-   "inTarget": 15,
+   "inTarget": 14,
    "error": "",
    "used": {
     "slug": "airwallex",
@@ -235,8 +235,8 @@
     }
    ],
    "ok": true,
-   "total": 397,
-   "inTarget": 62,
+   "total": 396,
+   "inTarget": 61,
    "error": "",
    "used": {
     "type": "amazon"
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 727,
+   "total": 724,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -518,7 +518,7 @@
     }
    ],
    "ok": true,
-   "total": 232,
+   "total": 231,
    "inTarget": 13,
    "error": "",
    "used": {
@@ -590,7 +590,7 @@
     }
    ],
    "ok": true,
-   "total": 283,
+   "total": 278,
    "inTarget": 11,
    "error": "",
    "used": {
@@ -653,7 +653,7 @@
     }
    ],
    "ok": true,
-   "total": 168,
+   "total": 170,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -680,7 +680,7 @@
     }
    ],
    "ok": true,
-   "total": 320,
+   "total": 319,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 561,
+   "total": 560,
    "inTarget": 9,
    "error": "",
    "used": {
@@ -1058,7 +1058,7 @@
     }
    ],
    "ok": true,
-   "total": 745,
+   "total": 744,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -1292,7 +1292,7 @@
     }
    ],
    "ok": true,
-   "total": 186,
+   "total": 187,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1310,7 +1310,7 @@
     }
    ],
    "ok": true,
-   "total": 324,
+   "total": 323,
    "inTarget": 26,
    "error": "",
    "used": {
@@ -1497,7 +1497,7 @@
     }
    ],
    "ok": true,
-   "total": 226,
+   "total": 224,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2138,7 +2138,7 @@
     }
    ],
    "ok": true,
-   "total": 5,
+   "total": 6,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2350,7 +2350,7 @@
     }
    ],
    "ok": true,
-   "total": 10,
+   "total": 11,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2404,7 +2404,7 @@
     }
    ],
    "ok": true,
-   "total": 455,
+   "total": 454,
    "inTarget": 17,
    "error": "",
    "used": {
@@ -2649,7 +2649,7 @@
     }
    ],
    "ok": true,
-   "total": 331,
+   "total": 330,
    "inTarget": 27,
    "error": "",
    "used": {
@@ -2667,8 +2667,8 @@
     }
    ],
    "ok": true,
-   "total": 412,
-   "inTarget": 2,
+   "total": 414,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "okx",
@@ -2694,7 +2694,7 @@
     }
    ],
    "ok": true,
-   "total": 906,
+   "total": 904,
    "inTarget": 13,
    "error": "",
    "used": {
@@ -2743,7 +2743,7 @@
    ],
    "ok": true,
    "total": 15,
-   "inTarget": 1,
+   "inTarget": 0,
    "error": "",
    "used": {
     "eu": false,
@@ -2851,7 +2851,7 @@
     }
    ],
    "ok": true,
-   "total": 129,
+   "total": 128,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3141,7 +3141,7 @@
     }
    ],
    "ok": true,
-   "total": 240,
+   "total": 241,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -3171,7 +3171,7 @@
    ],
    "ok": true,
    "total": 448,
-   "inTarget": 28,
+   "inTarget": 29,
    "error": "",
    "used": {
     "type": "workday",
@@ -3190,7 +3190,7 @@
     }
    ],
    "ok": true,
-   "total": 312,
+   "total": 308,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -3379,7 +3379,7 @@
     }
    ],
    "ok": true,
-   "total": 404,
+   "total": 405,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -3514,7 +3514,7 @@
     }
    ],
    "ok": true,
-   "total": 741,
+   "total": 740,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -3541,7 +3541,7 @@
     }
    ],
    "ok": true,
-   "total": 137,
+   "total": 138,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3816,7 +3816,7 @@
     }
    ],
    "ok": true,
-   "total": 306,
+   "total": 307,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -4186,7 +4186,7 @@
     }
    ],
    "ok": true,
-   "total": 108,
+   "total": 114,
    "inTarget": 19,
    "error": "",
    "used": {

@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T02:18:46.510861+00:00",
- "seconds": 42,
- "rawJobs": 17567,
- "candidates": 1020,
- "kept": 529,
+ "generatedAt": "2026-12-22T03:58:02.898553+00:00",
+ "seconds": 38,
+ "rawJobs": 17558,
+ "candidates": 1003,
+ "kept": 523,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -15,7 +15,7 @@
     }
    ],
    "ok": true,
-   "total": 62,
+   "total": 61,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -101,8 +101,8 @@
     }
    ],
    "ok": true,
-   "total": 207,
-   "inTarget": 1,
+   "total": 201,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "adyen",
@@ -119,7 +119,7 @@
     }
    ],
    "ok": true,
-   "total": 218,
+   "total": 212,
    "inTarget": 7,
    "error": "",
    "used": {
@@ -137,7 +137,7 @@
     }
    ],
    "ok": true,
-   "total": 178,
+   "total": 174,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -164,8 +164,8 @@
     }
    ],
    "ok": true,
-   "total": 190,
-   "inTarget": 2,
+   "total": 196,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "airbnb",
@@ -200,7 +200,7 @@
     }
    ],
    "ok": true,
-   "total": 521,
+   "total": 522,
    "inTarget": 14,
    "error": "",
    "used": {
@@ -235,8 +235,8 @@
     }
    ],
    "ok": true,
-   "total": 396,
-   "inTarget": 61,
+   "total": 386,
+   "inTarget": 58,
    "error": "",
    "used": {
     "type": "amazon"
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 724,
+   "total": 730,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -316,7 +316,7 @@
    ],
    "ok": true,
    "total": 72,
-   "inTarget": 2,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "arhs",
@@ -482,7 +482,7 @@
     }
    ],
    "ok": true,
-   "total": 20,
+   "total": 22,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -519,7 +519,7 @@
    ],
    "ok": true,
    "total": 231,
-   "inTarget": 13,
+   "inTarget": 12,
    "error": "",
    "used": {
     "slug": "binance",
@@ -536,7 +536,7 @@
     }
    ],
    "ok": true,
-   "total": 178,
+   "total": 174,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -590,7 +590,7 @@
     }
    ],
    "ok": true,
-   "total": 278,
+   "total": 283,
    "inTarget": 11,
    "error": "",
    "used": {
@@ -618,7 +618,7 @@
    ],
    "ok": true,
    "total": 18,
-   "inTarget": 1,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "buildkite",
@@ -653,8 +653,8 @@
     }
    ],
    "ok": true,
-   "total": 170,
-   "inTarget": 2,
+   "total": 176,
+   "inTarget": 3,
    "error": "",
    "used": {
     "slug": "bybit",
@@ -761,7 +761,7 @@
     }
    ],
    "ok": true,
-   "total": 22,
+   "total": 23,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 560,
+   "total": 558,
    "inTarget": 9,
    "error": "",
    "used": {
@@ -912,7 +912,7 @@
     }
    ],
    "ok": true,
-   "total": 135,
+   "total": 139,
    "inTarget": 5,
    "error": "",
    "used": {
@@ -939,7 +939,7 @@
     }
    ],
    "ok": true,
-   "total": 221,
+   "total": 219,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -975,7 +975,7 @@
     }
    ],
    "ok": true,
-   "total": 379,
+   "total": 378,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1003,7 +1003,7 @@
     }
    ],
    "ok": true,
-   "total": 14,
+   "total": 15,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1058,7 +1058,7 @@
     }
    ],
    "ok": true,
-   "total": 744,
+   "total": 729,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -1076,7 +1076,7 @@
     }
    ],
    "ok": true,
-   "total": 392,
+   "total": 395,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -1112,7 +1112,7 @@
     }
    ],
    "ok": true,
-   "total": 188,
+   "total": 181,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1211,8 +1211,8 @@
     }
    ],
    "ok": true,
-   "total": 23,
-   "inTarget": 2,
+   "total": 24,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "discord",
@@ -1256,7 +1256,7 @@
     }
    ],
    "ok": true,
-   "total": 78,
+   "total": 80,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1292,7 +1292,7 @@
     }
    ],
    "ok": true,
-   "total": 187,
+   "total": 184,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1310,8 +1310,8 @@
     }
    ],
    "ok": true,
-   "total": 323,
-   "inTarget": 26,
+   "total": 329,
+   "inTarget": 22,
    "error": "",
    "used": {
     "slug": "elastic",
@@ -1427,7 +1427,7 @@
     }
    ],
    "ok": true,
-   "total": 69,
+   "total": 70,
    "inTarget": 7,
    "error": "",
    "used": {
@@ -1515,7 +1515,7 @@
     }
    ],
    "ok": true,
-   "total": 11,
+   "total": 10,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1560,7 +1560,7 @@
     }
    ],
    "ok": true,
-   "total": 43,
+   "total": 41,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -1587,7 +1587,7 @@
     }
    ],
    "ok": true,
-   "total": 116,
+   "total": 114,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1605,7 +1605,7 @@
     }
    ],
    "ok": true,
-   "total": 11,
+   "total": 12,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1659,7 +1659,7 @@
     }
    ],
    "ok": true,
-   "total": 27,
+   "total": 28,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1703,7 +1703,7 @@
     }
    ],
    "ok": true,
-   "total": 179,
+   "total": 177,
    "inTarget": 59,
    "error": "",
    "used": {
@@ -1720,8 +1720,8 @@
     }
    ],
    "ok": true,
-   "total": 413,
-   "inTarget": 7,
+   "total": 410,
+   "inTarget": 6,
    "error": "",
    "used": {
     "slug": "grab",
@@ -1828,7 +1828,7 @@
     }
    ],
    "ok": true,
-   "total": 18,
+   "total": 19,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1882,7 +1882,7 @@
     }
    ],
    "ok": true,
-   "total": 135,
+   "total": 141,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1900,7 +1900,7 @@
     }
    ],
    "ok": true,
-   "total": 135,
+   "total": 141,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1965,8 +1965,8 @@
     }
    ],
    "ok": true,
-   "total": 82,
-   "inTarget": 3,
+   "total": 72,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "instacart",
@@ -1983,7 +1983,7 @@
     }
    ],
    "ok": true,
-   "total": 160,
+   "total": 158,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -2021,7 +2021,7 @@
    ],
    "ok": true,
    "total": 300,
-   "inTarget": 46,
+   "inTarget": 50,
    "error": "",
    "used": {
     "type": "oracle",
@@ -2039,7 +2039,7 @@
     }
    ],
    "ok": true,
-   "total": 22,
+   "total": 24,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2206,7 +2206,7 @@
     }
    ],
    "ok": true,
-   "total": 141,
+   "total": 142,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2260,7 +2260,7 @@
     }
    ],
    "ok": true,
-   "total": 11,
+   "total": 10,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2304,7 +2304,7 @@
     }
    ],
    "ok": true,
-   "total": 64,
+   "total": 63,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2368,7 +2368,7 @@
     }
    ],
    "ok": true,
-   "total": 41,
+   "total": 42,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2404,7 +2404,7 @@
     }
    ],
    "ok": true,
-   "total": 454,
+   "total": 448,
    "inTarget": 17,
    "error": "",
    "used": {
@@ -2422,7 +2422,7 @@
     }
    ],
    "ok": true,
-   "total": 58,
+   "total": 64,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2449,7 +2449,7 @@
     }
    ],
    "ok": true,
-   "total": 17,
+   "total": 19,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2485,7 +2485,7 @@
     }
    ],
    "ok": true,
-   "total": 55,
+   "total": 54,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2524,7 +2524,7 @@
     }
    ],
    "ok": true,
-   "total": 40,
+   "total": 39,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2552,7 +2552,7 @@
     }
    ],
    "ok": true,
-   "total": 172,
+   "total": 176,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2649,8 +2649,8 @@
     }
    ],
    "ok": true,
-   "total": 330,
-   "inTarget": 27,
+   "total": 338,
+   "inTarget": 28,
    "error": "",
    "used": {
     "slug": "okta",
@@ -2667,7 +2667,7 @@
     }
    ],
    "ok": true,
-   "total": 414,
+   "total": 419,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -2694,7 +2694,7 @@
     }
    ],
    "ok": true,
-   "total": 904,
+   "total": 892,
    "inTarget": 13,
    "error": "",
    "used": {
@@ -2762,7 +2762,7 @@
    ],
    "ok": true,
    "total": 8,
-   "inTarget": 2,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "paddle",
@@ -2851,8 +2851,8 @@
     }
    ],
    "ok": true,
-   "total": 128,
-   "inTarget": 3,
+   "total": 127,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "pinterest",
@@ -2869,7 +2869,7 @@
     }
    ],
    "ok": true,
-   "total": 129,
+   "total": 127,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2959,7 +2959,7 @@
     }
    ],
    "ok": true,
-   "total": 27,
+   "total": 26,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2986,7 +2986,7 @@
     }
    ],
    "ok": true,
-   "total": 183,
+   "total": 181,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3040,8 +3040,8 @@
     }
    ],
    "ok": true,
-   "total": 175,
-   "inTarget": 1,
+   "total": 174,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "reddit",
@@ -3094,7 +3094,7 @@
     }
    ],
    "ok": true,
-   "total": 215,
+   "total": 216,
    "inTarget": 17,
    "error": "",
    "used": {
@@ -3141,7 +3141,7 @@
     }
    ],
    "ok": true,
-   "total": 241,
+   "total": 238,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -3170,8 +3170,8 @@
     }
    ],
    "ok": true,
-   "total": 448,
-   "inTarget": 29,
+   "total": 440,
+   "inTarget": 30,
    "error": "",
    "used": {
     "type": "workday",
@@ -3190,7 +3190,7 @@
     }
    ],
    "ok": true,
-   "total": 308,
+   "total": 318,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -3217,7 +3217,7 @@
     }
    ],
    "ok": true,
-   "total": 12,
+   "total": 11,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3361,7 +3361,7 @@
     }
    ],
    "ok": true,
-   "total": 80,
+   "total": 79,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3379,7 +3379,7 @@
     }
    ],
    "ok": true,
-   "total": 405,
+   "total": 399,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -3462,8 +3462,8 @@
     }
    ],
    "ok": true,
-   "total": 20,
-   "inTarget": 3,
+   "total": 27,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "squarespace",
@@ -3514,8 +3514,8 @@
     }
    ],
    "ok": true,
-   "total": 740,
-   "inTarget": 4,
+   "total": 732,
+   "inTarget": 5,
    "error": "",
    "used": {
     "slug": "stripe",
@@ -3577,7 +3577,7 @@
     }
    ],
    "ok": true,
-   "total": 43,
+   "total": 44,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3604,7 +3604,7 @@
     }
    ],
    "ok": true,
-   "total": 11,
+   "total": 14,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3712,7 +3712,7 @@
     }
    ],
    "ok": true,
-   "total": 27,
+   "total": 28,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3762,7 +3762,7 @@
     }
    ],
    "ok": true,
-   "total": 90,
+   "total": 89,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3816,7 +3816,7 @@
     }
    ],
    "ok": true,
-   "total": 307,
+   "total": 322,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -3875,7 +3875,7 @@
     }
    ],
    "ok": true,
-   "total": 103,
+   "total": 107,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4044,7 +4044,7 @@
     }
    ],
    "ok": true,
-   "total": 138,
+   "total": 134,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4062,7 +4062,7 @@
     }
    ],
    "ok": true,
-   "total": 21,
+   "total": 25,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -4116,7 +4116,7 @@
     }
    ],
    "ok": true,
-   "total": 8,
+   "total": 9,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4150,7 +4150,7 @@
     }
    ],
    "ok": true,
-   "total": 16,
+   "total": 15,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -4168,8 +4168,8 @@
     }
    ],
    "ok": true,
-   "total": 17,
-   "inTarget": 1,
+   "total": 16,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "xendit",
@@ -4186,7 +4186,7 @@
     }
    ],
    "ok": true,
-   "total": 114,
+   "total": 116,
    "inTarget": 19,
    "error": "",
    "used": {
@@ -4241,7 +4241,7 @@
     }
    ],
    "ok": true,
-   "total": 32,
+   "total": 30,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -4306,7 +4306,7 @@
     }
    ],
    "ok": true,
-   "total": 31,
+   "total": 32,
    "inTarget": 1,
    "error": "",
    "used": {

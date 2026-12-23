@@ -1,85 +1,85 @@
-# Job feed - 2026-12-22 03:58 UTC
+# Job feed - 2026-12-23 03:23 UTC
 
-Boards read: 129 of 339 - raw jobs 17558 - after title/location/date filters 1003 - kept 523
+Boards read: 129 of 339 - raw jobs 17488 - after title/location/date filters 1005 - kept 524
 
 | Country | Jobs |
 |---|---|
-| ae | 7 |
-| au | 18 |
-| ca | 92 |
+| ae | 6 |
+| au | 19 |
+| ca | 91 |
 | ch | 18 |
-| ie | 55 |
+| ie | 54 |
 | in | 80 |
 | lu | 1 |
 | nl | 12 |
 | sg | 39 |
-| uk | 63 |
-| us | 138 |
+| uk | 62 |
+| us | 142 |
 
 ## Boards with jobs kept
 
-- Google (google): 59 of 177
-- Amazon (amazon): 58 of 386
-- JPMorgan Chase (oracle): 50 of 300
-- Salesforce (workday): 30 of 440
-- Okta (greenhouse): 28 of 338
+- Amazon (amazon): 59 of 386
+- Google (google): 58 of 174
+- JPMorgan Chase (oracle): 51 of 300
+- Salesforce (workday): 29 of 422
 - Oracle (oracle): 28 of 300
-- Elastic (greenhouse): 22 of 329
+- Okta (greenhouse): 27 of 327
+- Elastic (greenhouse): 22 of 319
 - Xero (ashby): 19 of 116
-- MongoDB (greenhouse): 17 of 448
-- Robinhood (greenhouse): 17 of 216
-- Airwallex (ashby): 14 of 522
-- OpenAI (ashby): 13 of 892
-- Binance (greenhouse): 12 of 231
-- Brex (greenhouse): 11 of 283
-- Cloudflare (greenhouse): 9 of 558
+- MongoDB (greenhouse): 18 of 445
+- Robinhood (greenhouse): 17 of 219
+- Airwallex (ashby): 14 of 523
+- OpenAI (ashby): 13 of 891
+- Binance (greenhouse): 12 of 234
+- Brex (greenhouse): 11 of 279
+- Cloudflare (greenhouse): 8 of 553
 - Snowflake (ashby): 8 of 399
-- Toast (greenhouse): 8 of 322
-- Affirm (greenhouse): 7 of 212
-- Faire (greenhouse): 7 of 70
-- Grab (smartrecruiters): 6 of 410
-- Cohere (ashby): 5 of 139
-- Stripe (greenhouse): 5 of 732
-- 1Password (ashby): 4 of 61
-- Afterpay (greenhouse): 4 of 174
+- Affirm (greenhouse): 7 of 209
+- Faire (greenhouse): 7 of 67
+- Toast (greenhouse): 7 of 313
+- Afterpay (greenhouse): 6 of 176
+- Grab (smartrecruiters): 6 of 413
+- Cohere (ashby): 5 of 137
+- Stripe (greenhouse): 5 of 726
+- 1Password (ashby): 4 of 60
 - Airbnb (greenhouse): 4 of 196
-- Asana (greenhouse): 4 of 116
-- Benevity (ashby): 4 of 22
-- Datadog (greenhouse): 4 of 395
-- Flow Traders (greenhouse): 4 of 41
-- Intercom (greenhouse): 4 of 158
-- Pinterest (greenhouse): 4 of 127
+- Asana (greenhouse): 4 of 114
+- Benevity (ashby): 4 of 24
+- Datadog (greenhouse): 4 of 392
+- Flow Traders (greenhouse): 4 of 40
+- Intercom (greenhouse): 4 of 161
+- Pinterest (greenhouse): 4 of 123
 - Squarespace (greenhouse): 4 of 27
-- Anthropic (greenhouse): 3 of 730
-- Bybit (greenhouse): 3 of 176
+- Anthropic (greenhouse): 3 of 736
+- Bybit (greenhouse): 3 of 177
 - Databricks (greenhouse): 3 of 729
-- Smartsheet (greenhouse): 3 of 79
+- Smartsheet (greenhouse): 3 of 75
+- Discord (greenhouse): 2 of 27
 - Dropbox (greenhouse): 2 of 80
-- Flexport (greenhouse): 2 of 224
-- Instacart (greenhouse): 2 of 72
-- Lyft (greenhouse): 2 of 142
-- Nexthink (smartrecruiters): 2 of 54
+- Flexport (greenhouse): 2 of 227
+- Instacart (greenhouse): 2 of 65
+- Lyft (greenhouse): 2 of 158
+- Nexthink (smartrecruiters): 2 of 55
 - Palantir (lever): 2 of 315
 - Plaid (ashby): 2 of 127
-- Rubrik (greenhouse): 2 of 238
-- Samsara (greenhouse): 2 of 318
-- Snyk (ashby): 2 of 37
-- Wealthsimple (ashby): 2 of 25
+- Samsara (greenhouse): 2 of 314
+- Snyk (ashby): 2 of 39
+- Wealthsimple (ashby): 2 of 24
+- Workhuman (ashby): 2 of 16
 - Airtasker (ashby): 1 of 5
 - Arhs (smartrecruiters): 1 of 72
-- Coinbase (greenhouse): 1 of 219
+- Coinbase (greenhouse): 1 of 220
 - Deliveroo (greenhouse): 1 of 181
-- Discord (greenhouse): 1 of 24
-- Freshworks (smartrecruiters): 1 of 114
-- Gusto (greenhouse): 1 of 82
-- IMC (greenhouse): 1 of 141
+- Freshworks (smartrecruiters): 1 of 113
+- Gusto (greenhouse): 1 of 83
+- IMC (greenhouse): 1 of 142
 - OKX (greenhouse): 1 of 419
 - Ramp (ashby): 1 of 181
+- Rubrik (greenhouse): 1 of 239
 - Thought Machine (ashby): 1 of 28
 - Tide (greenhouse): 1 of 89
-- Workhuman (ashby): 1 of 15
 - Zeta (lever): 1 of 30
-- Zopa (lever): 1 of 32
+- Zopa (lever): 1 of 31
 
 ## Not reachable
 

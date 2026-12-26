@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25T03:12:54.837613+00:00",
- "seconds": 31,
- "rawJobs": 17112,
- "candidates": 912,
- "kept": 463,
+ "generatedAt": "2026-12-26T03:07:44.948097+00:00",
+ "seconds": 25,
+ "rawJobs": 16790,
+ "candidates": 790,
+ "kept": 420,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -262,7 +262,7 @@
    ],
    "ok": true,
    "total": 736,
-   "inTarget": 3,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "anthropic",
@@ -518,8 +518,8 @@
     }
    ],
    "ok": true,
-   "total": 235,
-   "inTarget": 12,
+   "total": 236,
+   "inTarget": 11,
    "error": "",
    "used": {
     "slug": "binance",
@@ -653,8 +653,8 @@
     }
    ],
    "ok": true,
-   "total": 172,
-   "inTarget": 2,
+   "total": 171,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "bybit",
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 543,
+   "total": 542,
    "inTarget": 6,
    "error": "",
    "used": {
@@ -913,7 +913,7 @@
    ],
    "ok": true,
    "total": 141,
-   "inTarget": 6,
+   "inTarget": 5,
    "error": "",
    "used": {
     "slug": "cohere",
@@ -1497,7 +1497,7 @@
     }
    ],
    "ok": true,
-   "total": 231,
+   "total": 232,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1605,7 +1605,7 @@
     }
    ],
    "ok": true,
-   "total": 12,
+   "total": 10,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1721,7 +1721,7 @@
    ],
    "ok": true,
    "total": 416,
-   "inTarget": 3,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "grab",
@@ -1966,7 +1966,7 @@
    ],
    "ok": true,
    "total": 67,
-   "inTarget": 2,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "instacart",
@@ -2345,7 +2345,7 @@
     }
    ],
    "ok": true,
-   "total": 11,
+   "total": 0,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2644,8 +2644,8 @@
     }
    ],
    "ok": true,
-   "total": 317,
-   "inTarget": 25,
+   "total": 314,
+   "inTarget": 20,
    "error": "",
    "used": {
     "slug": "okta",
@@ -2662,7 +2662,7 @@
     }
    ],
    "ok": true,
-   "total": 424,
+   "total": 423,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -2690,7 +2690,7 @@
    ],
    "ok": true,
    "total": 878,
-   "inTarget": 11,
+   "inTarget": 10,
    "error": "",
    "used": {
     "slug": "openai",
@@ -2716,15 +2716,10 @@
      "site": "CX_45001"
     }
    ],
-   "ok": true,
-   "total": 300,
-   "inTarget": 26,
-   "error": "",
-   "used": {
-    "type": "oracle",
-    "host": "eeho.fa.us2.oraclecloud.com",
-    "site": "CX_45001"
-   }
+   "ok": false,
+   "total": 0,
+   "inTarget": 0,
+   "error": "oracle: HTTPError: HTTP Error 503: Service Unavailable"
   },
   "Outreach": {
    "company": "Outreach",
@@ -2846,7 +2841,7 @@
     }
    ],
    "ok": true,
-   "total": 139,
+   "total": 136,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -2927,7 +2922,7 @@
     }
    ],
    "ok": true,
-   "total": 42,
+   "total": 43,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3090,7 +3085,7 @@
    ],
    "ok": true,
    "total": 218,
-   "inTarget": 18,
+   "inTarget": 16,
    "error": "",
    "used": {
     "slug": "robinhood",
@@ -3165,7 +3160,7 @@
     }
    ],
    "ok": true,
-   "total": 419,
+   "total": 418,
    "inTarget": 27,
    "error": "",
    "used": {
@@ -3185,7 +3180,7 @@
     }
    ],
    "ok": true,
-   "total": 308,
+   "total": 311,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -3374,7 +3369,7 @@
     }
    ],
    "ok": true,
-   "total": 399,
+   "total": 398,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -3393,7 +3388,7 @@
    ],
    "ok": true,
    "total": 38,
-   "inTarget": 2,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "snyk",
@@ -3509,7 +3504,7 @@
     }
    ],
    "ok": true,
-   "total": 722,
+   "total": 721,
    "inTarget": 6,
    "error": "",
    "used": {
@@ -3757,7 +3752,7 @@
     }
    ],
    "ok": true,
-   "total": 84,
+   "total": 81,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3812,7 +3807,7 @@
    ],
    "ok": true,
    "total": 307,
-   "inTarget": 8,
+   "inTarget": 6,
    "error": "",
    "used": {
     "slug": "toast",

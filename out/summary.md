@@ -1,39 +1,40 @@
-# Job feed - 2026-12-26 03:07 UTC
+# Job feed - 2026-12-27 02:40 UTC
 
-Boards read: 127 of 339 - raw jobs 16790 - after title/location/date filters 790 - kept 420
+Boards read: 128 of 339 - raw jobs 17086 - after title/location/date filters 860 - kept 439
 
 | Country | Jobs |
 |---|---|
 | ae | 4 |
 | au | 22 |
-| ca | 83 |
+| ca | 82 |
 | ch | 15 |
-| ie | 42 |
-| in | 54 |
+| ie | 41 |
+| in | 65 |
 | lu | 1 |
 | nl | 10 |
-| sg | 28 |
-| uk | 46 |
-| us | 115 |
+| sg | 26 |
+| uk | 49 |
+| us | 124 |
 
 ## Boards with jobs kept
 
-- Amazon (amazon): 59 of 386
+- Amazon (amazon): 59 of 385
 - Google (google): 54 of 177
+- Oracle (oracle): 27 of 300
 - Salesforce (workday): 27 of 418
 - Elastic (greenhouse): 22 of 316
-- Okta (greenhouse): 20 of 314
+- Okta (greenhouse): 20 of 313
 - Xero (ashby): 19 of 117
-- Airwallex (ashby): 18 of 526
-- MongoDB (greenhouse): 18 of 441
-- Robinhood (greenhouse): 16 of 218
+- Airwallex (ashby): 16 of 526
+- MongoDB (greenhouse): 16 of 441
+- Robinhood (greenhouse): 16 of 217
 - Binance (greenhouse): 11 of 236
 - Brex (greenhouse): 11 of 283
 - OpenAI (ashby): 10 of 878
 - Snowflake (ashby): 8 of 398
 - Affirm (greenhouse): 7 of 202
 - Afterpay (greenhouse): 6 of 174
-- Cloudflare (greenhouse): 6 of 542
+- Cloudflare (greenhouse): 6 of 541
 - Stripe (greenhouse): 6 of 721
 - Toast (greenhouse): 6 of 307
 - Cohere (ashby): 5 of 141
@@ -47,10 +48,9 @@ Boards read: 127 of 339 - raw jobs 16790 - after title/location/date filters 790
 - Flow Traders (greenhouse): 4 of 42
 - Intercom (greenhouse): 4 of 168
 - Squarespace (greenhouse): 4 of 28
-- Pinterest (greenhouse): 3 of 136
+- Pinterest (greenhouse): 3 of 135
 - Smartsheet (greenhouse): 3 of 76
-- Anthropic (greenhouse): 2 of 736
-- Discord (greenhouse): 2 of 27
+- Anthropic (greenhouse): 2 of 738
 - Dropbox (greenhouse): 2 of 82
 - Grab (smartrecruiters): 2 of 416
 - Lyft (greenhouse): 2 of 154
@@ -58,15 +58,14 @@ Boards read: 127 of 339 - raw jobs 16790 - after title/location/date filters 790
 - Paddle (ashby): 2 of 12
 - Palantir (lever): 2 of 315
 - Plaid (ashby): 2 of 126
-- Samsara (greenhouse): 2 of 311
 - Thought Machine (ashby): 2 of 26
-- Wealthsimple (ashby): 2 of 26
 - Workhuman (ashby): 2 of 16
 - Airtasker (ashby): 1 of 5
 - Arhs (smartrecruiters): 1 of 72
 - Bybit (greenhouse): 1 of 171
 - Coinbase (greenhouse): 1 of 214
 - Deliveroo (greenhouse): 1 of 182
+- Discord (greenhouse): 1 of 27
 - Flexport (greenhouse): 1 of 232
 - Freshworks (smartrecruiters): 1 of 116
 - Gusto (greenhouse): 1 of 87
@@ -74,9 +73,10 @@ Boards read: 127 of 339 - raw jobs 16790 - after title/location/date filters 790
 - Instacart (greenhouse): 1 of 67
 - OKX (greenhouse): 1 of 423
 - Ramp (ashby): 1 of 178
-- Rubrik (greenhouse): 1 of 234
+- Samsara (greenhouse): 1 of 314
 - Snyk (ashby): 1 of 38
 - Tide (greenhouse): 1 of 81
+- Wealthsimple (ashby): 1 of 26
 - Zeta (lever): 1 of 31
 - Zopa (lever): 1 of 32
 
@@ -212,7 +212,6 @@ Boards read: 127 of 339 - raw jobs 16790 - after title/location/date filters 790
 - Ohpen: no public board found
 - On: no public board found
 - Optiver: no public board found
-- Oracle: oracle: HTTPError: HTTP Error 503: Service Unavailable
 - PayPal: workday: HTTPError: HTTP Error 429: Too Many Requests
 - Personio: no public board found
 - PhonePe: no public board found

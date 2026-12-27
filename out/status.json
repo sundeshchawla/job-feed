@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-26T03:07:44.948097+00:00",
- "seconds": 25,
- "rawJobs": 16790,
- "candidates": 790,
- "kept": 420,
+ "generatedAt": "2026-12-27T02:40:04.096744+00:00",
+ "seconds": 31,
+ "rawJobs": 17086,
+ "candidates": 860,
+ "kept": 439,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -101,7 +101,7 @@
     }
    ],
    "ok": true,
-   "total": 194,
+   "total": 193,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -201,7 +201,7 @@
    ],
    "ok": true,
    "total": 526,
-   "inTarget": 18,
+   "inTarget": 16,
    "error": "",
    "used": {
     "slug": "airwallex",
@@ -235,7 +235,7 @@
     }
    ],
    "ok": true,
-   "total": 386,
+   "total": 385,
    "inTarget": 59,
    "error": "",
    "used": {
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 736,
+   "total": 738,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 542,
+   "total": 541,
    "inTarget": 6,
    "error": "",
    "used": {
@@ -1212,7 +1212,7 @@
    ],
    "ok": true,
    "total": 27,
-   "inTarget": 2,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "discord",
@@ -2400,7 +2400,7 @@
    ],
    "ok": true,
    "total": 441,
-   "inTarget": 18,
+   "inTarget": 16,
    "error": "",
    "used": {
     "slug": "mongodb",
@@ -2417,7 +2417,7 @@
     }
    ],
    "ok": true,
-   "total": 63,
+   "total": 62,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2644,7 +2644,7 @@
     }
    ],
    "ok": true,
-   "total": 314,
+   "total": 313,
    "inTarget": 20,
    "error": "",
    "used": {
@@ -2716,10 +2716,15 @@
      "site": "CX_45001"
     }
    ],
-   "ok": false,
-   "total": 0,
-   "inTarget": 0,
-   "error": "oracle: HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "total": 300,
+   "inTarget": 27,
+   "error": "",
+   "used": {
+    "type": "oracle",
+    "host": "eeho.fa.us2.oraclecloud.com",
+    "site": "CX_45001"
+   }
   },
   "Outreach": {
    "company": "Outreach",
@@ -2841,7 +2846,7 @@
     }
    ],
    "ok": true,
-   "total": 136,
+   "total": 135,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3084,7 +3089,7 @@
     }
    ],
    "ok": true,
-   "total": 218,
+   "total": 217,
    "inTarget": 16,
    "error": "",
    "used": {
@@ -3132,7 +3137,7 @@
    ],
    "ok": true,
    "total": 234,
-   "inTarget": 1,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "rubrik",
@@ -3180,8 +3185,8 @@
     }
    ],
    "ok": true,
-   "total": 311,
-   "inTarget": 2,
+   "total": 314,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "samsara",
@@ -3531,7 +3536,7 @@
     }
    ],
    "ok": true,
-   "total": 124,
+   "total": 122,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -4053,7 +4058,7 @@
    ],
    "ok": true,
    "total": 26,
-   "inTarget": 2,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "wealthsimple",

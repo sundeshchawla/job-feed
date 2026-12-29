@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-28T02:55:33.785473+00:00",
- "seconds": 33,
- "rawJobs": 17072,
- "candidates": 849,
- "kept": 431,
+ "generatedAt": "2026-12-29T04:41:53.133785+00:00",
+ "seconds": 35,
+ "rawJobs": 17291,
+ "candidates": 923,
+ "kept": 471,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -15,7 +15,7 @@
     }
    ],
    "ok": true,
-   "total": 61,
+   "total": 62,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -101,7 +101,7 @@
     }
    ],
    "ok": true,
-   "total": 193,
+   "total": 196,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -119,8 +119,8 @@
     }
    ],
    "ok": true,
-   "total": 202,
-   "inTarget": 7,
+   "total": 197,
+   "inTarget": 5,
    "error": "",
    "used": {
     "slug": "affirm",
@@ -137,7 +137,7 @@
     }
    ],
    "ok": true,
-   "total": 174,
+   "total": 172,
    "inTarget": 6,
    "error": "",
    "used": {
@@ -200,7 +200,7 @@
     }
    ],
    "ok": true,
-   "total": 526,
+   "total": 517,
    "inTarget": 15,
    "error": "",
    "used": {
@@ -235,7 +235,7 @@
     }
    ],
    "ok": true,
-   "total": 384,
+   "total": 383,
    "inTarget": 58,
    "error": "",
    "used": {
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 738,
+   "total": 737,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -518,8 +518,8 @@
     }
    ],
    "ok": true,
-   "total": 236,
-   "inTarget": 11,
+   "total": 241,
+   "inTarget": 9,
    "error": "",
    "used": {
     "slug": "binance",
@@ -536,7 +536,7 @@
     }
    ],
    "ok": true,
-   "total": 174,
+   "total": 172,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -653,7 +653,7 @@
     }
    ],
    "ok": true,
-   "total": 169,
+   "total": 165,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -885,7 +885,7 @@
     }
    ],
    "ok": true,
-   "total": 541,
+   "total": 536,
    "inTarget": 6,
    "error": "",
    "used": {
@@ -939,7 +939,7 @@
     }
    ],
    "ok": true,
-   "total": 214,
+   "total": 211,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1058,7 +1058,7 @@
     }
    ],
    "ok": true,
-   "total": 715,
+   "total": 699,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1112,7 +1112,7 @@
     }
    ],
    "ok": true,
-   "total": 183,
+   "total": 179,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1211,7 +1211,7 @@
     }
    ],
    "ok": true,
-   "total": 27,
+   "total": 26,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1256,7 +1256,7 @@
     }
    ],
    "ok": true,
-   "total": 82,
+   "total": 84,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1292,7 +1292,7 @@
     }
    ],
    "ok": true,
-   "total": 185,
+   "total": 187,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1310,7 +1310,7 @@
     }
    ],
    "ok": true,
-   "total": 315,
+   "total": 311,
    "inTarget": 22,
    "error": "",
    "used": {
@@ -1497,7 +1497,7 @@
     }
    ],
    "ok": true,
-   "total": 232,
+   "total": 235,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1622,10 +1622,14 @@
      "type": "workable"
     }
    ],
-   "ok": false,
-   "total": 0,
+   "ok": true,
+   "total": 10,
    "inTarget": 0,
-   "error": "workable: HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "",
+   "used": {
+    "slug": "fundingsocieties",
+    "type": "workable"
+   }
   },
   "G42": {
    "company": "G42",
@@ -1655,7 +1659,7 @@
     }
    ],
    "ok": true,
-   "total": 27,
+   "total": 26,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1699,8 +1703,8 @@
     }
    ],
    "ok": true,
-   "total": 177,
-   "inTarget": 54,
+   "total": 174,
+   "inTarget": 53,
    "error": "",
    "used": {
     "type": "google"
@@ -1716,7 +1720,7 @@
     }
    ],
    "ok": true,
-   "total": 415,
+   "total": 406,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -1752,7 +1756,7 @@
     }
    ],
    "ok": true,
-   "total": 87,
+   "total": 85,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1878,7 +1882,7 @@
     }
    ],
    "ok": true,
-   "total": 141,
+   "total": 140,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1896,7 +1900,7 @@
     }
    ],
    "ok": true,
-   "total": 141,
+   "total": 140,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -1961,7 +1965,7 @@
     }
    ],
    "ok": true,
-   "total": 67,
+   "total": 69,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1979,8 +1983,8 @@
     }
    ],
    "ok": true,
-   "total": 169,
-   "inTarget": 4,
+   "total": 171,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "intercom",
@@ -2015,10 +2019,15 @@
      "site": "CX_1001"
     }
    ],
-   "ok": false,
-   "total": 0,
-   "inTarget": 0,
-   "error": "oracle: HTTPError: HTTP Error 302: Moved Temporarily"
+   "ok": true,
+   "total": 300,
+   "inTarget": 48,
+   "error": "",
+   "used": {
+    "type": "oracle",
+    "host": "jpmc.fa.oraclecloud.com",
+    "site": "CX_1001"
+   }
   },
   "Judo Bank": {
    "company": "Judo Bank",
@@ -2197,7 +2206,7 @@
     }
    ],
    "ok": true,
-   "total": 153,
+   "total": 149,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2359,7 +2368,7 @@
     }
    ],
    "ok": true,
-   "total": 38,
+   "total": 37,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -2395,8 +2404,8 @@
     }
    ],
    "ok": true,
-   "total": 441,
-   "inTarget": 15,
+   "total": 436,
+   "inTarget": 14,
    "error": "",
    "used": {
     "slug": "mongodb",
@@ -2476,7 +2485,7 @@
     }
    ],
    "ok": true,
-   "total": 55,
+   "total": 59,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -2640,7 +2649,7 @@
     }
    ],
    "ok": true,
-   "total": 312,
+   "total": 308,
    "inTarget": 20,
    "error": "",
    "used": {
@@ -2659,7 +2668,7 @@
    ],
    "ok": true,
    "total": 423,
-   "inTarget": 0,
+   "inTarget": 1,
    "error": "",
    "used": {
     "slug": "okx",
@@ -2685,7 +2694,7 @@
     }
    ],
    "ok": true,
-   "total": 877,
+   "total": 874,
    "inTarget": 10,
    "error": "",
    "used": {
@@ -3031,7 +3040,7 @@
     }
    ],
    "ok": true,
-   "total": 170,
+   "total": 167,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3085,7 +3094,7 @@
     }
    ],
    "ok": true,
-   "total": 218,
+   "total": 214,
    "inTarget": 16,
    "error": "",
    "used": {
@@ -3132,7 +3141,7 @@
     }
    ],
    "ok": true,
-   "total": 234,
+   "total": 233,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3161,8 +3170,8 @@
     }
    ],
    "ok": true,
-   "total": 418,
-   "inTarget": 27,
+   "total": 416,
+   "inTarget": 26,
    "error": "",
    "used": {
     "type": "workday",
@@ -3181,7 +3190,7 @@
     }
    ],
    "ok": true,
-   "total": 319,
+   "total": 317,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3352,7 +3361,7 @@
     }
    ],
    "ok": true,
-   "total": 76,
+   "total": 79,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3370,7 +3379,7 @@
     }
    ],
    "ok": true,
-   "total": 397,
+   "total": 392,
    "inTarget": 8,
    "error": "",
    "used": {
@@ -3505,7 +3514,7 @@
     }
    ],
    "ok": true,
-   "total": 722,
+   "total": 720,
    "inTarget": 6,
    "error": "",
    "used": {
@@ -3532,7 +3541,7 @@
     }
    ],
    "ok": true,
-   "total": 122,
+   "total": 124,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3753,7 +3762,7 @@
     }
    ],
    "ok": true,
-   "total": 81,
+   "total": 80,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3780,7 +3789,7 @@
     }
    ],
    "ok": true,
-   "total": 30,
+   "total": 28,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -3807,7 +3816,7 @@
     }
    ],
    "ok": true,
-   "total": 306,
+   "total": 299,
    "inTarget": 6,
    "error": "",
    "used": {

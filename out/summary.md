@@ -1,58 +1,56 @@
-# Job feed - 2027-01-01 03:50 UTC
+# Job feed - 2027-01-02 03:32 UTC
 
-Boards read: 129 of 339 - raw jobs 17188 - after title/location/date filters 893 - kept 466
+Boards read: 129 of 339 - raw jobs 17223 - after title/location/date filters 886 - kept 465
 
 | Country | Jobs |
 |---|---|
 | ae | 3 |
-| au | 21 |
-| ca | 78 |
+| au | 24 |
+| ca | 73 |
 | ch | 15 |
-| ie | 41 |
-| in | 70 |
-| lu | 1 |
-| nl | 10 |
-| sg | 29 |
-| uk | 61 |
-| us | 137 |
+| ie | 39 |
+| in | 73 |
+| nl | 9 |
+| sg | 28 |
+| uk | 65 |
+| us | 136 |
 
 ## Boards with jobs kept
 
-- Amazon (amazon): 57 of 384
+- Amazon (amazon): 64 of 430
 - Google (google): 54 of 170
-- JPMorgan Chase (oracle): 46 of 300
+- JPMorgan Chase (oracle): 48 of 300
 - Oracle (oracle): 27 of 300
-- Salesforce (workday): 26 of 416
+- Salesforce (workday): 26 of 415
 - Elastic (greenhouse): 21 of 293
 - Okta (greenhouse): 18 of 306
 - Xero (ashby): 18 of 117
-- Airwallex (ashby): 16 of 516
-- Robinhood (greenhouse): 16 of 214
+- Airwallex (ashby): 16 of 513
+- Robinhood (greenhouse): 16 of 201
 - MongoDB (greenhouse): 14 of 426
 - Brex (greenhouse): 11 of 283
 - OpenAI (ashby): 10 of 875
-- Binance (greenhouse): 9 of 240
 - Snowflake (ashby): 8 of 390
+- Binance (greenhouse): 7 of 241
 - Afterpay (greenhouse): 6 of 173
-- Benevity (ashby): 6 of 25
 - Cloudflare (greenhouse): 6 of 531
-- Stripe (greenhouse): 6 of 717
+- Stripe (greenhouse): 6 of 716
 - Toast (greenhouse): 6 of 283
-- Affirm (greenhouse): 5 of 194
 - Cohere (ashby): 5 of 139
+- Affirm (greenhouse): 4 of 194
 - Airbnb (greenhouse): 4 of 197
 - Asana (greenhouse): 4 of 116
+- Benevity (ashby): 4 of 23
 - Datadog (greenhouse): 4 of 373
-- Flow Traders (greenhouse): 4 of 42
+- Flow Traders (greenhouse): 4 of 41
 - Lyft (greenhouse): 4 of 155
 - 1Password (ashby): 3 of 65
-- Faire (greenhouse): 3 of 70
-- Pinterest (greenhouse): 3 of 135
+- Pinterest (greenhouse): 3 of 136
 - Smartsheet (greenhouse): 3 of 77
 - Squarespace (greenhouse): 3 of 27
-- Anthropic (greenhouse): 2 of 736
+- Anthropic (greenhouse): 2 of 737
 - Databricks (greenhouse): 2 of 683
-- Dropbox (greenhouse): 2 of 88
+- Faire (greenhouse): 2 of 70
 - Grab (smartrecruiters): 2 of 405
 - Intercom (greenhouse): 2 of 187
 - Nexthink (smartrecruiters): 2 of 63
@@ -61,18 +59,16 @@ Boards read: 129 of 339 - raw jobs 17188 - after title/location/date filters 893
 - Plaid (ashby): 2 of 123
 - Thought Machine (ashby): 2 of 26
 - Airtasker (ashby): 1 of 5
-- Arhs (smartrecruiters): 1 of 58
 - Bybit (greenhouse): 1 of 170
-- Coinbase (greenhouse): 1 of 211
+- Coinbase (greenhouse): 1 of 210
 - Deliveroo (greenhouse): 1 of 180
 - Discord (greenhouse): 1 of 26
 - Flexport (greenhouse): 1 of 236
 - Gusto (greenhouse): 1 of 85
-- IMC (greenhouse): 1 of 141
 - Instacart (greenhouse): 1 of 69
 - OKX (greenhouse): 1 of 421
 - Ramp (ashby): 1 of 175
-- Samsara (greenhouse): 1 of 303
+- Samsara (greenhouse): 1 of 311
 - Snyk (ashby): 1 of 32
 - Swiggy (smartrecruiters): 1 of 122
 - Tide (greenhouse): 1 of 78

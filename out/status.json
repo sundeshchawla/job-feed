@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-01T03:50:41.502025+00:00",
- "seconds": 35,
- "rawJobs": 17188,
- "candidates": 893,
- "kept": 466,
+ "generatedAt": "2027-01-02T03:32:24.856104+00:00",
+ "seconds": 37,
+ "rawJobs": 17223,
+ "candidates": 886,
+ "kept": 465,
  "companies": {
   "1Password": {
    "company": "1Password",
@@ -101,7 +101,7 @@
     }
    ],
    "ok": true,
-   "total": 190,
+   "total": 191,
    "inTarget": 0,
    "error": "",
    "used": {
@@ -120,7 +120,7 @@
    ],
    "ok": true,
    "total": 194,
-   "inTarget": 5,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "affirm",
@@ -200,7 +200,7 @@
     }
    ],
    "ok": true,
-   "total": 516,
+   "total": 513,
    "inTarget": 16,
    "error": "",
    "used": {
@@ -235,8 +235,8 @@
     }
    ],
    "ok": true,
-   "total": 384,
-   "inTarget": 57,
+   "total": 430,
+   "inTarget": 64,
    "error": "",
    "used": {
     "type": "amazon"
@@ -261,7 +261,7 @@
     }
    ],
    "ok": true,
-   "total": 736,
+   "total": 737,
    "inTarget": 2,
    "error": "",
    "used": {
@@ -316,7 +316,7 @@
    ],
    "ok": true,
    "total": 58,
-   "inTarget": 1,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "arhs",
@@ -482,8 +482,8 @@
     }
    ],
    "ok": true,
-   "total": 25,
-   "inTarget": 6,
+   "total": 23,
+   "inTarget": 4,
    "error": "",
    "used": {
     "slug": "benevity",
@@ -518,8 +518,8 @@
     }
    ],
    "ok": true,
-   "total": 240,
-   "inTarget": 9,
+   "total": 241,
+   "inTarget": 7,
    "error": "",
    "used": {
     "slug": "binance",
@@ -939,7 +939,7 @@
     }
    ],
    "ok": true,
-   "total": 211,
+   "total": 210,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -1257,7 +1257,7 @@
    ],
    "ok": true,
    "total": 88,
-   "inTarget": 2,
+   "inTarget": 0,
    "error": "",
    "used": {
     "slug": "dropbox",
@@ -1428,7 +1428,7 @@
    ],
    "ok": true,
    "total": 70,
-   "inTarget": 3,
+   "inTarget": 2,
    "error": "",
    "used": {
     "slug": "faire",
@@ -1560,7 +1560,7 @@
     }
    ],
    "ok": true,
-   "total": 42,
+   "total": 41,
    "inTarget": 4,
    "error": "",
    "used": {
@@ -1883,7 +1883,7 @@
    ],
    "ok": true,
    "total": 141,
-   "inTarget": 1,
+   "inTarget": 0,
    "error": "",
    "used": {
     "type": "greenhouse",
@@ -2021,7 +2021,7 @@
    ],
    "ok": true,
    "total": 300,
-   "inTarget": 46,
+   "inTarget": 48,
    "error": "",
    "used": {
     "type": "oracle",
@@ -2851,7 +2851,7 @@
     }
    ],
    "ok": true,
-   "total": 135,
+   "total": 136,
    "inTarget": 3,
    "error": "",
    "used": {
@@ -3094,7 +3094,7 @@
     }
    ],
    "ok": true,
-   "total": 214,
+   "total": 201,
    "inTarget": 16,
    "error": "",
    "used": {
@@ -3170,7 +3170,7 @@
     }
    ],
    "ok": true,
-   "total": 416,
+   "total": 415,
    "inTarget": 26,
    "error": "",
    "used": {
@@ -3190,7 +3190,7 @@
     }
    ],
    "ok": true,
-   "total": 303,
+   "total": 311,
    "inTarget": 1,
    "error": "",
    "used": {
@@ -3514,7 +3514,7 @@
     }
    ],
    "ok": true,
-   "total": 717,
+   "total": 716,
    "inTarget": 6,
    "error": "",
    "used": {
@@ -3843,7 +3843,7 @@
     }
    ],
    "ok": true,
-   "total": 87,
+   "total": 86,
    "inTarget": 0,
    "error": "",
    "used": {
